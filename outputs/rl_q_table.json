@@ -1,0 +1,11 @@
+{
+  "issues=high|risk=medium|clones=none": {
+    "standard_cleanup": 39.1452,
+    "formatting_only": 0.0,
+    "imports_only": 0.0,
+    "exception_safety": 0.0,
+    "docstring_repair": 0.0,
+    "full_safe_cleanup": 0.0,
+    "aggressive_cleanup": 0.0
+  }
+}

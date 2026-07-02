@@ -1,0 +1,9 @@
+issue_type,repair_strategy,explanation
+High Cyclomatic Complexity,Extract Method and Guard Clauses,Split branching logic into smaller units and flatten nested conditions.
+Long Method,Extract Method,Move cohesive blocks into named helper functions.
+Long Parameter List,Introduce Parameter Object,Group related parameters into a config object or dataclass.
+Deep Nesting,Guard Clauses,Use early returns to reduce indentation depth.
+Low Maintainability,Reduce LOC and Complexity,Improve maintainability by simplifying functions.
+High Risk Function,Test-Gated Refactoring,Prioritize tests and small safe changes.
+Missing Docstring,Add Behavior Docstring,Document function purpose and expected inputs.
+Syntax Error,Manual Syntax Repair,Fix parse errors before automated refactoring.

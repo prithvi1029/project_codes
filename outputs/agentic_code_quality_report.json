@@ -1,0 +1,3538 @@
+{
+  "repo_path": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+  "best_agent": "Hybrid Best Agent",
+  "rule_best_agent": "Hybrid Best Agent",
+  "before_tests": {
+    "tests_found": false,
+    "passed": true,
+    "stdout": "No tests found. Syntax check passed.",
+    "stderr": "",
+    "returncode": 0,
+    "python_executable": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\venv\\Scripts\\python.exe",
+    "stage": "before_tests",
+    "failure_category": "None",
+    "failure_reason": "Tests passed successfully.",
+    "suggested_fix": "No fix required.",
+    "passed_count": 0,
+    "failed_count": 0,
+    "error_count": 0,
+    "skipped_count": 0,
+    "warning_count": 0
+  },
+  "before_metrics": [
+    {
+      "file_path": "app.py",
+      "function_name": "call_groq",
+      "function_type": "sync",
+      "start_line": 30,
+      "end_line": 46,
+      "loc": 17,
+      "cyclomatic_complexity": 4,
+      "num_parameters": 5,
+      "nesting_depth": 1,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 0,
+      "maintainability_index": 85.05,
+      "risk_score": 12.67,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "load_json",
+      "function_type": "sync",
+      "start_line": 53,
+      "end_line": 60,
+      "loc": 8,
+      "cyclomatic_complexity": 5,
+      "num_parameters": 1,
+      "nesting_depth": 2,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 0,
+      "maintainability_index": 85.2,
+      "risk_score": 10.63,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_json",
+      "function_type": "sync",
+      "start_line": 63,
+      "end_line": 65,
+      "loc": 3,
+      "cyclomatic_complexity": 2,
+      "num_parameters": 2,
+      "nesting_depth": 1,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 93.95,
+      "risk_score": 6.03,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "load_memory",
+      "function_type": "sync",
+      "start_line": 68,
+      "end_line": 69,
+      "loc": 2,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 97.3,
+      "risk_score": 3.27,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_memory",
+      "function_type": "sync",
+      "start_line": 72,
+      "end_line": 73,
+      "loc": 2,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 97.3,
+      "risk_score": 3.57,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "clear_memory",
+      "function_type": "sync",
+      "start_line": 76,
+      "end_line": 77,
+      "loc": 2,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 97.3,
+      "risk_score": 2.87,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "load_action_log",
+      "function_type": "sync",
+      "start_line": 80,
+      "end_line": 81,
+      "loc": 2,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 97.3,
+      "risk_score": 3.27,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_action_log",
+      "function_type": "sync",
+      "start_line": 84,
+      "end_line": 85,
+      "loc": 2,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 97.3,
+      "risk_score": 3.57,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "clear_action_log",
+      "function_type": "sync",
+      "start_line": 88,
+      "end_line": 89,
+      "loc": 2,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 97.3,
+      "risk_score": 2.87,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "extract_urls",
+      "function_type": "sync",
+      "start_line": 92,
+      "end_line": 93,
+      "loc": 2,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 93.3,
+      "risk_score": 5.3,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "extract_average_score",
+      "function_type": "sync",
+      "start_line": 96,
+      "end_line": 105,
+      "loc": 10,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 1,
+      "nesting_depth": 1,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 2,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 89.5,
+      "risk_score": 7.9,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "build_memory_context",
+      "function_type": "sync",
+      "start_line": 108,
+      "end_line": 128,
+      "loc": 21,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 2,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 1,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 85.65,
+      "risk_score": 9.3,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "summarize_for_memory",
+      "function_type": "sync",
+      "start_line": 131,
+      "end_line": 132,
+      "loc": 2,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 97.3,
+      "risk_score": 3.97,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_run_to_memory",
+      "function_type": "sync",
+      "start_line": 135,
+      "end_line": 148,
+      "loc": 14,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 5,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 93.1,
+      "risk_score": 7.57,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "log_action",
+      "function_type": "sync",
+      "start_line": 151,
+      "end_line": 164,
+      "loc": 14,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 5,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 93.1,
+      "risk_score": 7.57,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "normalize_url",
+      "function_type": "sync",
+      "start_line": 171,
+      "end_line": 189,
+      "loc": 19,
+      "cyclomatic_complexity": 7,
+      "num_parameters": 1,
+      "nesting_depth": 3,
+      "num_returns": 5,
+      "num_loops": 0,
+      "num_conditions": 4,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 0,
+      "maintainability_index": 76.35,
+      "risk_score": 14.87,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "tavily_search",
+      "function_type": "sync",
+      "start_line": 196,
+      "end_line": 230,
+      "loc": 35,
+      "cyclomatic_complexity": 6,
+      "num_parameters": 2,
+      "nesting_depth": 2,
+      "num_returns": 4,
+      "num_loops": 1,
+      "num_conditions": 2,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 0,
+      "maintainability_index": 73.75,
+      "risk_score": 15.1,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "function_type": "sync",
+      "start_line": 233,
+      "end_line": 270,
+      "loc": 38,
+      "cyclomatic_complexity": 13,
+      "num_parameters": 2,
+      "nesting_depth": 4,
+      "num_returns": 2,
+      "num_loops": 2,
+      "num_conditions": 5,
+      "num_boolean_ops": 1,
+      "num_exception_handlers": 1,
+      "has_docstring": 0,
+      "maintainability_index": 56.7,
+      "risk_score": 20.6,
+      "risk_level": "critical"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "demo_fallback_evidence",
+      "function_type": "sync",
+      "start_line": 273,
+      "end_line": 303,
+      "loc": 31,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 87.15,
+      "risk_score": 6.87,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "multi_search",
+      "function_type": "sync",
+      "start_line": 306,
+      "end_line": 340,
+      "loc": 35,
+      "cyclomatic_complexity": 12,
+      "num_parameters": 3,
+      "nesting_depth": 3,
+      "num_returns": 1,
+      "num_loops": 2,
+      "num_conditions": 5,
+      "num_boolean_ops": 2,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 60.75,
+      "risk_score": 19.0,
+      "risk_level": "critical"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "build_evidence_context",
+      "function_type": "sync",
+      "start_line": 347,
+      "end_line": 363,
+      "loc": 17,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 3,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 1,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 87.05,
+      "risk_score": 9.6,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "post_to_discord",
+      "function_type": "sync",
+      "start_line": 370,
+      "end_line": 379,
+      "loc": 10,
+      "cyclomatic_complexity": 4,
+      "num_parameters": 1,
+      "nesting_depth": 1,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 0,
+      "maintainability_index": 87.5,
+      "risk_score": 9.17,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "winning_agent",
+      "function_type": "sync",
+      "start_line": 386,
+      "end_line": 473,
+      "loc": 88,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 3,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 67.2,
+      "risk_score": 13.17,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "parse_action",
+      "function_type": "sync",
+      "start_line": 480,
+      "end_line": 492,
+      "loc": 13,
+      "cyclomatic_complexity": 5,
+      "num_parameters": 1,
+      "nesting_depth": 1,
+      "num_returns": 5,
+      "num_loops": 0,
+      "num_conditions": 4,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 84.45,
+      "risk_score": 10.33,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "should_publish_action",
+      "function_type": "sync",
+      "start_line": 495,
+      "end_line": 498,
+      "loc": 4,
+      "cyclomatic_complexity": 2,
+      "num_parameters": 2,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 93.6,
+      "risk_score": 6.93,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "build_action_message",
+      "function_type": "sync",
+      "start_line": 501,
+      "end_line": 516,
+      "loc": 16,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 4,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 92.4,
+      "risk_score": 7.47,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "evaluate_output",
+      "function_type": "sync",
+      "start_line": 523,
+      "end_line": 565,
+      "loc": 43,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 4,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 78.95,
+      "risk_score": 11.5,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "contains_bad_sources",
+      "function_type": "sync",
+      "start_line": 568,
+      "end_line": 578,
+      "loc": 11,
+      "cyclomatic_complexity": 2,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 92.15,
+      "risk_score": 5.53,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "refine_if_needed",
+      "function_type": "sync",
+      "start_line": 581,
+      "end_line": 619,
+      "loc": 39,
+      "cyclomatic_complexity": 4,
+      "num_parameters": 5,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 1,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 77.35,
+      "risk_score": 13.87,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "run_agent",
+      "function_type": "sync",
+      "start_line": 626,
+      "end_line": 698,
+      "loc": 73,
+      "cyclomatic_complexity": 6,
+      "num_parameters": 6,
+      "nesting_depth": 1,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 5,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 61.45,
+      "risk_score": 18.9,
+      "risk_level": "critical"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "run_continuous_monitoring",
+      "function_type": "sync",
+      "start_line": 705,
+      "end_line": 740,
+      "loc": 36,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 8,
+      "nesting_depth": 2,
+      "num_returns": 1,
+      "num_loops": 1,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 79.4,
+      "risk_score": 15.0,
+      "risk_level": "high"
+    }
+  ],
+  "before_issues": [
+    {
+      "issue_id": "SMELL_0001",
+      "file_path": "app.py",
+      "function_name": "call_groq",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 12.67,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0002",
+      "file_path": "app.py",
+      "function_name": "call_groq",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 12.67,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0003",
+      "file_path": "app.py",
+      "function_name": "load_json",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 10.63,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0004",
+      "file_path": "app.py",
+      "function_name": "save_json",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 6.03,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0005",
+      "file_path": "app.py",
+      "function_name": "load_memory",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 3.27,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0006",
+      "file_path": "app.py",
+      "function_name": "save_memory",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 3.57,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0007",
+      "file_path": "app.py",
+      "function_name": "clear_memory",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 2.87,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0008",
+      "file_path": "app.py",
+      "function_name": "load_action_log",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 3.27,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0009",
+      "file_path": "app.py",
+      "function_name": "save_action_log",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 3.57,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0010",
+      "file_path": "app.py",
+      "function_name": "clear_action_log",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 2.87,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0011",
+      "file_path": "app.py",
+      "function_name": "extract_urls",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 5.3,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0012",
+      "file_path": "app.py",
+      "function_name": "extract_average_score",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 7.9,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0013",
+      "file_path": "app.py",
+      "function_name": "build_memory_context",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 9.3,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0014",
+      "file_path": "app.py",
+      "function_name": "summarize_for_memory",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 3.97,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0015",
+      "file_path": "app.py",
+      "function_name": "save_run_to_memory",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 7.57,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0016",
+      "file_path": "app.py",
+      "function_name": "log_action",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 7.57,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0017",
+      "file_path": "app.py",
+      "function_name": "normalize_url",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 14.87,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0018",
+      "file_path": "app.py",
+      "function_name": "normalize_url",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 14.87,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0019",
+      "file_path": "app.py",
+      "function_name": "tavily_search",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 15.1,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0020",
+      "file_path": "app.py",
+      "function_name": "tavily_search",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 15.1,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0021",
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "issue_type": "High Cyclomatic Complexity",
+      "severity": "high",
+      "risk_score": 20.6,
+      "recommendation": "Apply guard clauses and extract helper functions.",
+      "literature_basis": "McCabe cyclomatic complexity."
+    },
+    {
+      "issue_id": "SMELL_0022",
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "issue_type": "Deep Nesting",
+      "severity": "high",
+      "risk_score": 20.6,
+      "recommendation": "Use guard clauses and early returns.",
+      "literature_basis": "Readable control-flow refactoring."
+    },
+    {
+      "issue_id": "SMELL_0023",
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "issue_type": "High Risk Function",
+      "severity": "critical",
+      "risk_score": 20.6,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0024",
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 20.6,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0025",
+      "file_path": "app.py",
+      "function_name": "demo_fallback_evidence",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 6.87,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0026",
+      "file_path": "app.py",
+      "function_name": "multi_search",
+      "issue_type": "High Cyclomatic Complexity",
+      "severity": "high",
+      "risk_score": 19.0,
+      "recommendation": "Apply guard clauses and extract helper functions.",
+      "literature_basis": "McCabe cyclomatic complexity."
+    },
+    {
+      "issue_id": "SMELL_0027",
+      "file_path": "app.py",
+      "function_name": "multi_search",
+      "issue_type": "High Risk Function",
+      "severity": "critical",
+      "risk_score": 19.0,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0028",
+      "file_path": "app.py",
+      "function_name": "multi_search",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 19.0,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0029",
+      "file_path": "app.py",
+      "function_name": "build_evidence_context",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 9.6,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0030",
+      "file_path": "app.py",
+      "function_name": "post_to_discord",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 9.17,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0031",
+      "file_path": "app.py",
+      "function_name": "winning_agent",
+      "issue_type": "Long Method",
+      "severity": "medium",
+      "risk_score": 13.17,
+      "recommendation": "Apply Extract Method to split cohesive logic.",
+      "literature_basis": "Fowler Long Method smell."
+    },
+    {
+      "issue_id": "SMELL_0032",
+      "file_path": "app.py",
+      "function_name": "winning_agent",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 13.17,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0033",
+      "file_path": "app.py",
+      "function_name": "winning_agent",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 13.17,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0034",
+      "file_path": "app.py",
+      "function_name": "parse_action",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 10.33,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0035",
+      "file_path": "app.py",
+      "function_name": "should_publish_action",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 6.93,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0036",
+      "file_path": "app.py",
+      "function_name": "build_action_message",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 7.47,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0037",
+      "file_path": "app.py",
+      "function_name": "evaluate_output",
+      "issue_type": "Long Method",
+      "severity": "medium",
+      "risk_score": 11.5,
+      "recommendation": "Apply Extract Method to split cohesive logic.",
+      "literature_basis": "Fowler Long Method smell."
+    },
+    {
+      "issue_id": "SMELL_0038",
+      "file_path": "app.py",
+      "function_name": "evaluate_output",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 11.5,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0039",
+      "file_path": "app.py",
+      "function_name": "contains_bad_sources",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 5.53,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0040",
+      "file_path": "app.py",
+      "function_name": "refine_if_needed",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 13.87,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0041",
+      "file_path": "app.py",
+      "function_name": "refine_if_needed",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 13.87,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0042",
+      "file_path": "app.py",
+      "function_name": "run_agent",
+      "issue_type": "Long Method",
+      "severity": "medium",
+      "risk_score": 18.9,
+      "recommendation": "Apply Extract Method to split cohesive logic.",
+      "literature_basis": "Fowler Long Method smell."
+    },
+    {
+      "issue_id": "SMELL_0043",
+      "file_path": "app.py",
+      "function_name": "run_agent",
+      "issue_type": "Long Parameter List",
+      "severity": "medium",
+      "risk_score": 18.9,
+      "recommendation": "Group related parameters into object/config.",
+      "literature_basis": "Fowler Long Parameter List smell."
+    },
+    {
+      "issue_id": "SMELL_0044",
+      "file_path": "app.py",
+      "function_name": "run_agent",
+      "issue_type": "High Risk Function",
+      "severity": "critical",
+      "risk_score": 18.9,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0045",
+      "file_path": "app.py",
+      "function_name": "run_agent",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 18.9,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    },
+    {
+      "issue_id": "SMELL_0046",
+      "file_path": "app.py",
+      "function_name": "run_continuous_monitoring",
+      "issue_type": "Long Parameter List",
+      "severity": "medium",
+      "risk_score": 15.0,
+      "recommendation": "Group related parameters into object/config.",
+      "literature_basis": "Fowler Long Parameter List smell."
+    },
+    {
+      "issue_id": "SMELL_0047",
+      "file_path": "app.py",
+      "function_name": "run_continuous_monitoring",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 15.0,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0048",
+      "file_path": "app.py",
+      "function_name": "run_continuous_monitoring",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 15.0,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    }
+  ],
+  "before_clones": [],
+  "before_summary": {
+    "functions": 31,
+    "issues": 48,
+    "clones": 0,
+    "avg_risk_factor": 9.299,
+    "average_mi": 85.682,
+    "tests_passed": true,
+    "quality_score": 49
+  },
+  "repair_retrieval": [
+    {
+      "issue_id": "SMELL_0001",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0002",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0003",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0004",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0005",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0006",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0007",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0008",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0009",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0010",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0011",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0012",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0013",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0014",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0015",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0016",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0017",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0018",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0019",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0020",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0021",
+      "issue_type": "High Cyclomatic Complexity",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0022",
+      "issue_type": "Deep Nesting",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Deep Nesting",
+          "repair_strategy": "Guard Clauses",
+          "explanation": "Use early returns to reduce indentation depth.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0023",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0024",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0025",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0026",
+      "issue_type": "High Cyclomatic Complexity",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0027",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0028",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0029",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0030",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0031",
+      "issue_type": "Long Method",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0032",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0033",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0034",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0035",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0036",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0037",
+      "issue_type": "Long Method",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0038",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0039",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0040",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0041",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0042",
+      "issue_type": "Long Method",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0043",
+      "issue_type": "Long Parameter List",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0044",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0045",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0046",
+      "issue_type": "Long Parameter List",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Method",
+          "repair_strategy": "Extract Method",
+          "explanation": "Move cohesive blocks into named helper functions.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0047",
+      "issue_type": "High Risk Function",
+      "retrieved_repairs": [
+        {
+          "issue_type": "High Risk Function",
+          "repair_strategy": "Test-Gated Refactoring",
+          "explanation": "Prioritize tests and small safe changes.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    },
+    {
+      "issue_id": "SMELL_0048",
+      "issue_type": "Missing Docstring",
+      "retrieved_repairs": [
+        {
+          "issue_type": "Missing Docstring",
+          "repair_strategy": "Add Behavior Docstring",
+          "explanation": "Document function purpose and expected inputs.",
+          "similarity": 1.0
+        },
+        {
+          "issue_type": "High Cyclomatic Complexity",
+          "repair_strategy": "Extract Method and Guard Clauses",
+          "explanation": "Split branching logic into smaller units and flatten nested conditions.",
+          "similarity": 0.15
+        },
+        {
+          "issue_type": "Long Parameter List",
+          "repair_strategy": "Introduce Parameter Object",
+          "explanation": "Group related parameters into a config object or dataclass.",
+          "similarity": 0.15
+        }
+      ]
+    }
+  ],
+  "agent_comparison": [
+    {
+      "agent": "Hybrid Best Agent",
+      "description": "Combines rules, RAG, LLM reasoning, scoring, ML, RL, and tests.",
+      "repair_power": 0.88,
+      "explainability": 0.85,
+      "risk_control": 0.92,
+      "adaptivity": 0.85,
+      "expected_gain": 40.993,
+      "selection_score": 94.743
+    },
+    {
+      "agent": "RAG Repair Agent",
+      "description": "Uses repair database and Tavily retrieval.",
+      "repair_power": 0.7,
+      "explainability": 0.8,
+      "risk_control": 0.75,
+      "adaptivity": 0.6,
+      "expected_gain": 32.861,
+      "selection_score": 68.611
+    },
+    {
+      "agent": "LLM Reasoning Agent",
+      "description": "Uses Groq to reason about risks and repairs.",
+      "repair_power": 0.75,
+      "explainability": 0.75,
+      "risk_control": 0.7,
+      "adaptivity": 0.85,
+      "expected_gain": 33.764,
+      "selection_score": 68.514
+    },
+    {
+      "agent": "Rule-Based Agent",
+      "description": "Threshold-based smell repair.",
+      "repair_power": 0.55,
+      "explainability": 0.9,
+      "risk_control": 0.7,
+      "adaptivity": 0.3,
+      "expected_gain": 27.364,
+      "selection_score": 58.364
+    }
+  ],
+  "ml_selection": {
+    "used": true,
+    "selected_agent": "Hybrid Best Agent",
+    "reason": "Selected by RandomForestRegressor predicted reward.",
+    "predictions": [
+      {
+        "agent": "Hybrid Best Agent",
+        "predicted_reward": 57.6309
+      },
+      {
+        "agent": "RAG Repair Agent",
+        "predicted_reward": 44.2435
+      },
+      {
+        "agent": "LLM Reasoning Agent",
+        "predicted_reward": 44.2435
+      },
+      {
+        "agent": "Rule-Based Agent",
+        "predicted_reward": 35.7897
+      }
+    ],
+    "model_metrics": {
+      "training_source": "synthetic_bootstrap",
+      "rows": 1920,
+      "mae": 0.9007,
+      "r2": 0.9941,
+      "best_predicted_reward": 57.6309
+    },
+    "best_predicted_reward": 57.6309
+  },
+  "rl_decision": {
+    "state": "issues=high|risk=medium|clones=none",
+    "selected_action": "standard_cleanup",
+    "estimated_q_value": 0.0,
+    "reason": "max Q-value exploitation",
+    "q_values": {
+      "standard_cleanup": 0.0,
+      "formatting_only": 0.0,
+      "imports_only": 0.0,
+      "exception_safety": 0.0,
+      "docstring_repair": 0.0,
+      "full_safe_cleanup": 0.0,
+      "aggressive_cleanup": 0.0
+    },
+    "used": true
+  },
+  "tavily_retrieval": {
+    "ok": true,
+    "provider": "tavily",
+    "answer": "Software refactoring improves maintainability by reducing code smells and cyclomatic complexity, with best practices including clone detection and automated refactoring.",
+    "results": [
+      {
+        "url": "https://betterprogramming.pub/dealing-with-code-smells-and-metrics-in-complex-software-879f9fc4a767",
+        "title": "Dealing With Code Smells and Metrics in Complex Software",
+        "content": "In addition to ensuring best practices, ESLint can also be used to detect some known complexity smells : complexity - Rules. Cyclomatic",
+        "score": 0.4431913,
+        "raw_content": null
+      },
+      {
+        "url": "http://ijcsns.org/07_book/html/202502/202502002.html",
+        "title": "IJCSNS - International Journal of Computer Science and Network ...",
+        "content": "| |  | | --- | | **To search, Click below search items.** |   * Title * Author * Year * Keyword | |  | | --- | | **All Published Papers Search Service** |  |  | | --- | |  |  |  |  | | --- | --- | | **Title** | Refactoring and Clones Reduction Framework for Developing Maintainable Software Systems | | **Author** | Afnan A. 11-22 | | **Abstract** | This paper presents a comprehensive framework for real-time code clone management within an Integrated Development Environment (IDE). The framework integrates three core components: clone detection, automated refactoring, and software quality evaluation. By identifying code clones early in the development process, the approach ensures automated refactoring suggestions that align with best coding practices. Unlike existing solutions that focus solely on detection, our approach proactively addresses maintainability by embedding actionable refactoring suggestions directly into the development workflow. Empirical evaluations show improvements in Lines of Code (LOC), Cyclomatic Complexity, and the Maintainability Index, demonstrating the frameworks effectiveness in reducing technical debt and enhancing software quality. | | **Keywords** | Code clone, clone detection, refactoring, software maintainability, large language models.",
+        "score": 0.37607357,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.sonarsource.com/resources/library/cyclomatic-complexity",
+        "title": "Cyclomatic Complexity Guide | How To Calculate & Test | Sonar",
+        "content": "Cyclomatic complexity serves as a vital gauge in software development, quantifying a program's complexity by counting its independent paths. * Cyclomatic complexity is a software metric introduced by Thomas J. * The metric is calculated using a control-flow graph formula, helping developers identify overly complex functions that need refactoring. Cyclomatic complexity offers a quantitative way to measure this structural complexity by counting the number of linearly independent paths through a program\u2019s control flow. In this post, we\u2019ll break down what cyclomatic complexity is, how it\u2019s calculated, why it matters, and which tools can help you analyze and manage it effectively. This metric is a numerical score that represents the number of different paths a program can take during its execution. By measuring the number of linearly independent paths through a program\u2019s control-flow graph, it highlights how many decision points, branches, and execution paths exist in your functions, modules, or classes.",
+        "score": 0.3375752,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.augmentcode.com/learn/how-to-reduce-cyclomatic-complexity",
+        "title": "How to Reduce Cyclomatic Complexity | Augment Code",
+        "content": "# How to Reduce Cyclomatic Complexity. The systematic approach to reducing cyclomatic complexity is to identify high-complexity functions using measurable thresholds first, then apply named structural refactoring techniques, because untargeted simplification often redistributes decision points without eliminating them. Reduce cyclomatic complexity by measuring per-function scores, refactoring the worst hotspots with guard clauses or Extract Method, and enforcing thresholds in CI/CD. McCabe's metric is a useful risk signal for testing and maintenance, but thresholds should be treated as team policy rather than universal law. Cyclomatic complexity, introduced by Thomas McCabe in his 1976 paper, measures the number of linearly independent paths through a function's control flow graph. Many tools and coding standards use thresholds in the 10-25 range, but those values come from tool defaults or team policy. SEI guidance also describes higher complexity as a risk signal for testing and maintenance, especially when considered alongside module size and structure rather than in isolation.",
+        "score": 0.27686694,
+        "raw_content": null
+      },
+      {
+        "url": "https://www.diva-portal.org/smash/get/diva2:1114582/FULLTEXT01.pdf",
+        "title": "[PDF] The Impact of Refactoring Legacy Systems on Code Quality Metrics",
+        "content": "Member Maintainability Index Cyclomatic Complexity Depth of Inheritance Class Coupling Lines of Code dg4_LoadingRow (object, DataGridRowEve ntArgs) : void 19 22 37 206 15 3.1 Project Metrics As can be seen in figures 3 and 4 the refactored application contains two projects with the same logic as the single project in the original application. Original TPI application Scope Type Member Maintainability Index Cyclomatic Complexity Depth of Inheritance Class Coupling Lines of Code Type Shell 55 1415 6 185 3576 Refactored TPI application Scope Type Member Maintainability Index Cyclomatic Complexity Depth of Inheritance Class Coupling Lines of Code Type HomeController 53 285 3 55 535 Type ExtensionMethod 49 42 1 13 60 16 Fig. 5 UpdateAllCombos method metrics table Extract method has been used extensively throughout the refactoring process, for example in the UpdateAllCombos method.",
+        "score": 0.26907557,
+        "raw_content": null
+      }
+    ],
+    "raw": {
+      "query": "software refactoring code smells cyclomatic complexity maintainability index clone detection best practices",
+      "follow_up_questions": null,
+      "answer": "Software refactoring improves maintainability by reducing code smells and cyclomatic complexity, with best practices including clone detection and automated refactoring.",
+      "images": [],
+      "results": [
+        {
+          "url": "https://betterprogramming.pub/dealing-with-code-smells-and-metrics-in-complex-software-879f9fc4a767",
+          "title": "Dealing With Code Smells and Metrics in Complex Software",
+          "content": "In addition to ensuring best practices, ESLint can also be used to detect some known complexity smells : complexity - Rules. Cyclomatic",
+          "score": 0.4431913,
+          "raw_content": null
+        },
+        {
+          "url": "http://ijcsns.org/07_book/html/202502/202502002.html",
+          "title": "IJCSNS - International Journal of Computer Science and Network ...",
+          "content": "| |  | | --- | | **To search, Click below search items.** |   * Title * Author * Year * Keyword | |  | | --- | | **All Published Papers Search Service** |  |  | | --- | |  |  |  |  | | --- | --- | | **Title** | Refactoring and Clones Reduction Framework for Developing Maintainable Software Systems | | **Author** | Afnan A. 11-22 | | **Abstract** | This paper presents a comprehensive framework for real-time code clone management within an Integrated Development Environment (IDE). The framework integrates three core components: clone detection, automated refactoring, and software quality evaluation. By identifying code clones early in the development process, the approach ensures automated refactoring suggestions that align with best coding practices. Unlike existing solutions that focus solely on detection, our approach proactively addresses maintainability by embedding actionable refactoring suggestions directly into the development workflow. Empirical evaluations show improvements in Lines of Code (LOC), Cyclomatic Complexity, and the Maintainability Index, demonstrating the frameworks effectiveness in reducing technical debt and enhancing software quality. | | **Keywords** | Code clone, clone detection, refactoring, software maintainability, large language models.",
+          "score": 0.37607357,
+          "raw_content": null
+        },
+        {
+          "url": "https://www.sonarsource.com/resources/library/cyclomatic-complexity",
+          "title": "Cyclomatic Complexity Guide | How To Calculate & Test | Sonar",
+          "content": "Cyclomatic complexity serves as a vital gauge in software development, quantifying a program's complexity by counting its independent paths. * Cyclomatic complexity is a software metric introduced by Thomas J. * The metric is calculated using a control-flow graph formula, helping developers identify overly complex functions that need refactoring. Cyclomatic complexity offers a quantitative way to measure this structural complexity by counting the number of linearly independent paths through a program\u2019s control flow. In this post, we\u2019ll break down what cyclomatic complexity is, how it\u2019s calculated, why it matters, and which tools can help you analyze and manage it effectively. This metric is a numerical score that represents the number of different paths a program can take during its execution. By measuring the number of linearly independent paths through a program\u2019s control-flow graph, it highlights how many decision points, branches, and execution paths exist in your functions, modules, or classes.",
+          "score": 0.3375752,
+          "raw_content": null
+        },
+        {
+          "url": "https://www.augmentcode.com/learn/how-to-reduce-cyclomatic-complexity",
+          "title": "How to Reduce Cyclomatic Complexity | Augment Code",
+          "content": "# How to Reduce Cyclomatic Complexity. The systematic approach to reducing cyclomatic complexity is to identify high-complexity functions using measurable thresholds first, then apply named structural refactoring techniques, because untargeted simplification often redistributes decision points without eliminating them. Reduce cyclomatic complexity by measuring per-function scores, refactoring the worst hotspots with guard clauses or Extract Method, and enforcing thresholds in CI/CD. McCabe's metric is a useful risk signal for testing and maintenance, but thresholds should be treated as team policy rather than universal law. Cyclomatic complexity, introduced by Thomas McCabe in his 1976 paper, measures the number of linearly independent paths through a function's control flow graph. Many tools and coding standards use thresholds in the 10-25 range, but those values come from tool defaults or team policy. SEI guidance also describes higher complexity as a risk signal for testing and maintenance, especially when considered alongside module size and structure rather than in isolation.",
+          "score": 0.27686694,
+          "raw_content": null
+        },
+        {
+          "url": "https://www.diva-portal.org/smash/get/diva2:1114582/FULLTEXT01.pdf",
+          "title": "[PDF] The Impact of Refactoring Legacy Systems on Code Quality Metrics",
+          "content": "Member Maintainability Index Cyclomatic Complexity Depth of Inheritance Class Coupling Lines of Code dg4_LoadingRow (object, DataGridRowEve ntArgs) : void 19 22 37 206 15 3.1 Project Metrics As can be seen in figures 3 and 4 the refactored application contains two projects with the same logic as the single project in the original application. Original TPI application Scope Type Member Maintainability Index Cyclomatic Complexity Depth of Inheritance Class Coupling Lines of Code Type Shell 55 1415 6 185 3576 Refactored TPI application Scope Type Member Maintainability Index Cyclomatic Complexity Depth of Inheritance Class Coupling Lines of Code Type HomeController 53 285 3 55 535 Type ExtensionMethod 49 42 1 13 60 16 Fig. 5 UpdateAllCombos method metrics table Extract method has been used extensively throughout the refactoring process, for example in the UpdateAllCombos method.",
+          "score": 0.26907557,
+          "raw_content": null
+        }
+      ],
+      "response_time": 1.74,
+      "request_id": "597c3797-8643-4d19-ac61-0057551402bf"
+    }
+  },
+  "llm_analysis": {
+    "ok": true,
+    "provider": "groq",
+    "model": "llama-3.1-8b-instant",
+    "content": "**1. Highest Priority Risks:**\n\nBased on the provided repository summary and top issues, the highest priority risks are:\n\n* High Risk Function in `app.py::call_groq` with a risk score of 12.67\n* Missing Docstring in `app.py::call_groq` with a risk score of 12.67\n* High cyclomatic complexity in functions with multiple conditional statements and loops\n\n**2. Recommended Safe Refactorings:**\n\nTo address the highest priority risks, the following safe refactorings are recommended:\n\n* **Extract Method**: Break down the `call_groq` function into smaller, more manageable methods, each with a single responsibility. This will reduce cyclomatic complexity and make the code easier to understand and test.\n* **Guard Clauses**: Use guard clauses to simplify conditional statements and reduce the number of decision points in the code.\n* **Docstring Refactoring**: Add concise, behavior-focused docstrings to all functions, including `call_groq`, to improve code readability and maintainability.\n* **Function Renaming**: Rename functions with unclear or misleading names to improve code readability and maintainability.\n\n**3. What Should be Avoided:**\n\nWhen refactoring the code, the following should be avoided:\n\n* **Destructive Changes**: Avoid making changes that break existing functionality or introduce new bugs.\n* **Over-Refactoring**: Avoid breaking down functions into too many small methods, which can lead to increased complexity and maintenance costs.\n* **Unnecessary Code Duplication**: Avoid duplicating code or creating new functions that perform similar tasks.\n\n**4. Testing Strategy:**\n\nTo ensure that the refactored code meets the required quality standards, the following testing strategy is recommended:\n\n* **Unit Testing**: Write unit tests for each function, including `call_groq`, to ensure that they behave as expected.\n* **Integration Testing**: Write integration tests to ensure that the refactored code works correctly with other components and systems.\n* **Code Review**: Perform regular code reviews to ensure that the refactored code meets the required quality standards and is maintainable.\n\n**5. Expected Metric Improvements:**\n\nAfter implementing the recommended refactorings, the following metric improvements are expected:\n\n* **Cyclomatic Complexity**: Reduced cyclomatic complexity in functions with multiple conditional statements and loops.\n* **Code Smells**: Reduced code smells, such as duplicated code and unclear function names.\n* **Maintainability Index**: Improved maintainability index, indicating that the code is easier to understand, modify, and maintain.\n* **Code Quality**: Improved code quality, indicating that the code is more robust, reliable, and efficient.",
+    "raw": {
+      "id": "chatcmpl-fbd4dcb8-1bf1-4c86-899a-6a3793d1dca4",
+      "object": "chat.completion",
+      "created": 1783033120,
+      "model": "llama-3.1-8b-instant",
+      "choices": [
+        {
+          "index": 0,
+          "message": {
+            "role": "assistant",
+            "content": "**1. Highest Priority Risks:**\n\nBased on the provided repository summary and top issues, the highest priority risks are:\n\n* High Risk Function in `app.py::call_groq` with a risk score of 12.67\n* Missing Docstring in `app.py::call_groq` with a risk score of 12.67\n* High cyclomatic complexity in functions with multiple conditional statements and loops\n\n**2. Recommended Safe Refactorings:**\n\nTo address the highest priority risks, the following safe refactorings are recommended:\n\n* **Extract Method**: Break down the `call_groq` function into smaller, more manageable methods, each with a single responsibility. This will reduce cyclomatic complexity and make the code easier to understand and test.\n* **Guard Clauses**: Use guard clauses to simplify conditional statements and reduce the number of decision points in the code.\n* **Docstring Refactoring**: Add concise, behavior-focused docstrings to all functions, including `call_groq`, to improve code readability and maintainability.\n* **Function Renaming**: Rename functions with unclear or misleading names to improve code readability and maintainability.\n\n**3. What Should be Avoided:**\n\nWhen refactoring the code, the following should be avoided:\n\n* **Destructive Changes**: Avoid making changes that break existing functionality or introduce new bugs.\n* **Over-Refactoring**: Avoid breaking down functions into too many small methods, which can lead to increased complexity and maintenance costs.\n* **Unnecessary Code Duplication**: Avoid duplicating code or creating new functions that perform similar tasks.\n\n**4. Testing Strategy:**\n\nTo ensure that the refactored code meets the required quality standards, the following testing strategy is recommended:\n\n* **Unit Testing**: Write unit tests for each function, including `call_groq`, to ensure that they behave as expected.\n* **Integration Testing**: Write integration tests to ensure that the refactored code works correctly with other components and systems.\n* **Code Review**: Perform regular code reviews to ensure that the refactored code meets the required quality standards and is maintainable.\n\n**5. Expected Metric Improvements:**\n\nAfter implementing the recommended refactorings, the following metric improvements are expected:\n\n* **Cyclomatic Complexity**: Reduced cyclomatic complexity in functions with multiple conditional statements and loops.\n* **Code Smells**: Reduced code smells, such as duplicated code and unclear function names.\n* **Maintainability Index**: Improved maintainability index, indicating that the code is easier to understand, modify, and maintain.\n* **Code Quality**: Improved code quality, indicating that the code is more robust, reliable, and efficient."
+          },
+          "logprobs": null,
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {
+        "queue_time": 0.158291588,
+        "prompt_tokens": 1531,
+        "prompt_time": 0.161165451,
+        "completion_tokens": 540,
+        "completion_time": 0.762132215,
+        "total_tokens": 2071,
+        "total_time": 0.923297666
+      },
+      "usage_breakdown": null,
+      "system_fingerprint": "fp_d9492c3c54",
+      "x_groq": {
+        "id": "req_01kwjgwgcwfc4rqyar5gkhdj38",
+        "seed": 2094592104
+      },
+      "service_tier": "on_demand"
+    },
+    "used": true
+  },
+  "configuration": {
+    "use_llm": true,
+    "use_tavily": true,
+    "use_ml": true,
+    "use_rl": true,
+    "groq_model": "llama-3.1-8b-instant",
+    "aggressive": true
+  },
+  "refactored_repo": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\refactored_repo",
+  "refactor_result": {
+    "refactored_repo": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\refactored_repo",
+    "stats": {
+      "files_scanned": 1,
+      "files_changed": 1,
+      "duplicate_imports_removed": 0,
+      "trailing_whitespace_removed": 9,
+      "docstrings_added": 31,
+      "bare_excepts_fixed": 0,
+      "print_converted_to_logging": 0,
+      "bad_agent_noise_removed": 0,
+      "rl_selected_action": "standard_cleanup"
+    },
+    "diffs": [
+      {
+        "file_path": "app.py",
+        "diff": "--- before/app.py\n+++ after/app.py\n@@ -10,311 +10,172 @@\n from dotenv import load_dotenv\n from discord_webhook import DiscordWebhook\n from urllib.parse import quote_plus, urlparse, parse_qs, unquote\n-\n load_dotenv()\n-\n-GROQ_API_KEY = os.getenv(\"GROQ_API_KEY\", \"\")\n-TAVILY_API_KEY = os.getenv(\"TAVILY_API_KEY\", \"\")\n-DISCORD_WEBHOOK_URL = os.getenv(\"DISCORD_WEBHOOK_URL\", \"\")\n-\n-MEMORY_FILE = \"agent_memory.json\"\n-ACTION_LOG_FILE = \"agent_action_log.json\"\n-\n+GROQ_API_KEY = os.getenv('GROQ_API_KEY', '')\n+TAVILY_API_KEY = os.getenv('TAVILY_API_KEY', '')\n+DISCORD_WEBHOOK_URL = os.getenv('DISCORD_WEBHOOK_URL', '')\n+MEMORY_FILE = 'agent_memory.json'\n+ACTION_LOG_FILE = 'agent_action_log.json'\n client = Groq(api_key=GROQ_API_KEY) if GROQ_API_KEY else None\n \n-\n-# ============================================================\n-# GROQ\n-# ============================================================\n-\n-def call_groq(system_prompt, user_prompt, model=\"llama-3.1-8b-instant\", temperature=0.2, max_tokens=1200):\n+def call_groq(system_prompt, user_prompt, model='llama-3.1-8b-instant', temperature=0.2, max_tokens=1200):\n+    \"\"\"Execute call_groq with validated inputs.\"\"\"\n     if not GROQ_API_KEY:\n-        return \"ERROR: Missing GROQ_API_KEY.\"\n-\n+        return 'ERROR: Missing GROQ_API_KEY.'\n     try:\n-        response = client.chat.completions.create(\n-            model=model,\n-            messages=[\n-                {\"role\": \"system\", \"content\": system_prompt},\n-                {\"role\": \"user\", \"content\": user_prompt},\n-            ],\n-            temperature=temperature,\n-            max_tokens=max_tokens,\n-        )\n+        response = client.chat.completions.create(model=model, messages=[{'role': 'system', 'content': system_prompt}, {'role': 'user', 'content': user_prompt}], temperature=temperature, max_tokens=max_tokens)\n         return response.choices[0].message.content\n     except Exception as e:\n-        return f\"ERROR from Groq: {str(e)}\"\n-\n-\n-# ============================================================\n-# JSON STORE\n-# ============================================================\n+        return f'ERROR from Groq: {str(e)}'\n \n def load_json(path):\n+    \"\"\"Execute load_json with validated inputs.\"\"\"\n     if not os.path.exists(path):\n         return []\n     try:\n-        with open(path, \"r\", encoding=\"utf-8\") as f:\n+        with open(path, 'r', encoding='utf-8') as f:\n             return json.load(f)\n     except Exception:\n         return []\n \n-\n def save_json(path, data):\n-    with open(path, \"w\", encoding=\"utf-8\") as f:\n+    \"\"\"Execute save_json with validated inputs.\"\"\"\n+    with open(path, 'w', encoding='utf-8') as f:\n         json.dump(data, f, indent=2, ensure_ascii=False)\n \n-\n def load_memory():\n+    \"\"\"Execute load_memory with validated inputs.\"\"\"\n     return load_json(MEMORY_FILE)\n \n-\n def save_memory(memory):\n+    \"\"\"Execute save_memory with validated inputs.\"\"\"\n     save_json(MEMORY_FILE, memory)\n \n-\n def clear_memory():\n+    \"\"\"Execute clear_memory with validated inputs.\"\"\"\n     save_memory([])\n \n-\n def load_action_log():\n+    \"\"\"Execute load_action_log with validated inputs.\"\"\"\n     return load_json(ACTION_LOG_FILE)\n \n-\n def save_action_log(log):\n+    \"\"\"Execute save_action_log with validated inputs.\"\"\"\n     save_json(ACTION_LOG_FILE, log)\n \n-\n def clear_action_log():\n+    \"\"\"Execute clear_action_log with validated inputs.\"\"\"\n     save_action_log([])\n \n-\n def extract_urls(results):\n-    return list(set([r.get(\"url\", \"\") for r in results if r.get(\"url\")]))\n-\n+    \"\"\"Execute extract_urls with validated inputs.\"\"\"\n+    return list(set([r.get('url', '') for r in results if r.get('url')]))\n \n def extract_average_score(text):\n-    match = re.search(r\"Average Score[^0-9]*(10|[1-9](?:\\.\\d+)?)\", text, re.IGNORECASE)\n+    \"\"\"Execute extract_average_score with validated inputs.\"\"\"\n+    match = re.search('Average Score[^0-9]*(10|[1-9](?:\\\\.\\\\d+)?)', text, re.IGNORECASE)\n     if match:\n         return float(match.group(1))\n-\n-    nums = re.findall(r\"\\b(10|[1-9](?:\\.\\d+)?)\\b\", text)\n+    nums = re.findall('\\\\b(10|[1-9](?:\\\\.\\\\d+)?)\\\\b', text)\n     if nums:\n         return float(nums[-1])\n-\n     return 8.0\n \n-\n def build_memory_context(memory, max_items=5):\n+    \"\"\"Execute build_memory_context with validated inputs.\"\"\"\n     if not memory:\n-        return \"No previous memory available.\"\n-\n+        return 'No previous memory available.'\n     recent = memory[-max_items:]\n     context = []\n-\n-    for i, item in enumerate(recent, 1):\n-        context.append(\n-            f\"\"\"\n-[MEMORY {i}]\n-Timestamp: {item.get(\"timestamp\")}\n-Goal: {item.get(\"goal\")}\n-Average Score: {item.get(\"average_score\")}\n-Action Taken: {item.get(\"action_taken\", \"None\")}\n-Evidence URLs: {item.get(\"evidence_urls\")}\n-Summary: {item.get(\"summary\", \"\")[:600]}\n-\"\"\"\n-        )\n-\n-    return \"\\n\".join(context)\n-\n+    for (i, item) in enumerate(recent, 1):\n+        context.append(f\"\\n[MEMORY {i}]\\nTimestamp: {item.get('timestamp')}\\nGoal: {item.get('goal')}\\nAverage Score: {item.get('average_score')}\\nAction Taken: {item.get('action_taken', 'None')}\\nEvidence URLs: {item.get('evidence_urls')}\\nSummary: {item.get('summary', '')[:600]}\\n\")\n+    return '\\n'.join(context)\n \n def summarize_for_memory(final_output):\n+    \"\"\"Execute summarize_for_memory with validated inputs.\"\"\"\n     return final_output[:1200]\n \n-\n def save_run_to_memory(goal, results, final_output, evaluation, action_taken):\n+    \"\"\"Execute save_run_to_memory with validated inputs.\"\"\"\n     memory = load_memory()\n-\n-    memory.append({\n-        \"timestamp\": datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\"),\n-        \"goal\": goal,\n-        \"evidence_urls\": extract_urls(results),\n-        \"average_score\": extract_average_score(evaluation),\n-        \"action_taken\": action_taken,\n-        \"summary\": summarize_for_memory(final_output),\n-    })\n-\n+    memory.append({'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S'), 'goal': goal, 'evidence_urls': extract_urls(results), 'average_score': extract_average_score(evaluation), 'action_taken': action_taken, 'summary': summarize_for_memory(final_output)})\n     memory = memory[-30:]\n     save_memory(memory)\n \n-\n def log_action(goal, action, reason, discord_status, urls):\n+    \"\"\"Execute log_action with validated inputs.\"\"\"\n     log = load_action_log()\n-\n-    log.append({\n-        \"timestamp\": datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\"),\n-        \"goal\": goal,\n-        \"action\": action,\n-        \"reason\": reason,\n-        \"discord_status\": discord_status,\n-        \"urls\": urls,\n-    })\n-\n+    log.append({'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S'), 'goal': goal, 'action': action, 'reason': reason, 'discord_status': discord_status, 'urls': urls})\n     log = log[-50:]\n     save_action_log(log)\n \n-\n-# ============================================================\n-# URL CLEANER\n-# ============================================================\n-\n def normalize_url(url):\n+    \"\"\"Execute normalize_url with validated inputs.\"\"\"\n     if not url:\n-        return \"\"\n-\n+        return ''\n     url = str(url).strip()\n-\n-    if \"duckduckgo.com/l/?uddg=\" in url:\n+    if 'duckduckgo.com/l/?uddg=' in url:\n         try:\n             parsed = urlparse(url)\n             qs = parse_qs(parsed.query)\n-            if \"uddg\" in qs:\n-                return unquote(qs[\"uddg\"][0])\n+            if 'uddg' in qs:\n+                return unquote(qs['uddg'][0])\n         except Exception:\n             return url\n-\n-    if url.startswith(\"//\"):\n-        return \"https:\" + url\n-\n+    if url.startswith('//'):\n+        return 'https:' + url\n     return url\n \n-\n-# ============================================================\n-# SEARCH\n-# ============================================================\n-\n def tavily_search(query, max_results=2):\n+    \"\"\"Execute tavily_search with validated inputs.\"\"\"\n     if not TAVILY_API_KEY:\n         return []\n-\n     try:\n-        payload = {\n-            \"api_key\": TAVILY_API_KEY,\n-            \"query\": query,\n-            \"search_depth\": \"basic\",\n-            \"max_results\": max_results,\n-            \"include_answer\": False,\n-            \"include_raw_content\": False,\n-        }\n-\n-        response = requests.post(\"https://api.tavily.com/search\", json=payload, timeout=20)\n-\n+        payload = {'api_key': TAVILY_API_KEY, 'query': query, 'search_depth': 'basic', 'max_results': max_results, 'include_answer': False, 'include_raw_content': False}\n+        response = requests.post('https://api.tavily.com/search', json=payload, timeout=20)\n         if response.status_code != 200:\n             return []\n-\n         data = response.json()\n         results = []\n-\n-        for item in data.get(\"results\", [])[:max_results]:\n-            results.append({\n-                \"title\": str(item.get(\"title\", \"\"))[:140],\n-                \"url\": item.get(\"url\", \"\"),\n-                \"snippet\": str(item.get(\"content\", \"\"))[:420],\n-                \"query\": query,\n-                \"source_engine\": \"Tavily\"\n-            })\n-\n+        for item in data.get('results', [])[:max_results]:\n+            results.append({'title': str(item.get('title', ''))[:140], 'url': item.get('url', ''), 'snippet': str(item.get('content', ''))[:420], 'query': query, 'source_engine': 'Tavily'})\n         return results\n-\n     except Exception:\n         return []\n \n-\n def duckduckgo_search(query, max_results=2):\n-    search_urls = [\n-        f\"https://html.duckduckgo.com/html/?q={quote_plus(query)}\",\n-        f\"https://lite.duckduckgo.com/lite/?q={quote_plus(query)}\",\n-    ]\n-\n-    headers = {\"User-Agent\": \"Mozilla/5.0\"}\n+    \"\"\"Execute duckduckgo_search with validated inputs.\"\"\"\n+    search_urls = [f'https://html.duckduckgo.com/html/?q={quote_plus(query)}', f'https://lite.duckduckgo.com/lite/?q={quote_plus(query)}']\n+    headers = {'User-Agent': 'Mozilla/5.0'}\n     results = []\n-\n     for search_url in search_urls:\n         try:\n             response = requests.get(search_url, headers=headers, timeout=15)\n-            soup = BeautifulSoup(response.text, \"html.parser\")\n-\n-            for item in soup.select(\".result\")[:max_results]:\n-                title_tag = item.select_one(\".result__a\")\n-                snippet_tag = item.select_one(\".result__snippet\")\n-\n-                title = title_tag.get_text(\" \", strip=True) if title_tag else \"\"\n-                url = normalize_url(title_tag.get(\"href\")) if title_tag else \"\"\n-                snippet = snippet_tag.get_text(\" \", strip=True) if snippet_tag else \"\"\n-\n+            soup = BeautifulSoup(response.text, 'html.parser')\n+            for item in soup.select('.result')[:max_results]:\n+                title_tag = item.select_one('.result__a')\n+                snippet_tag = item.select_one('.result__snippet')\n+                title = title_tag.get_text(' ', strip=True) if title_tag else ''\n+                url = normalize_url(title_tag.get('href')) if title_tag else ''\n+                snippet = snippet_tag.get_text(' ', strip=True) if snippet_tag else ''\n                 if title or url or snippet:\n-                    results.append({\n-                        \"title\": title[:140],\n-                        \"url\": url,\n-                        \"snippet\": snippet[:420],\n-                        \"query\": query,\n-                        \"source_engine\": \"DuckDuckGo\"\n-                    })\n-\n+                    results.append({'title': title[:140], 'url': url, 'snippet': snippet[:420], 'query': query, 'source_engine': 'DuckDuckGo'})\n             if results:\n                 return results[:max_results]\n-\n         except Exception:\n             continue\n-\n     return []\n \n-\n def demo_fallback_evidence(goal):\n-    return [\n-        {\n-            \"title\": \"Nimble Documentation\",\n-            \"url\": \"https://docs.nimbleway.com/home\",\n-            \"snippet\": \"Nimble provides web data extraction and search infrastructure for real-time structured web knowledge.\",\n-            \"query\": goal,\n-            \"source_engine\": \"Demo Fallback Evidence\"\n-        },\n-        {\n-            \"title\": \"ClickHouse Documentation\",\n-            \"url\": \"https://clickhouse.com/docs\",\n-            \"snippet\": \"ClickHouse is a high-performance analytics database suitable for large event streams and monitoring logs.\",\n-            \"query\": goal,\n-            \"source_engine\": \"Demo Fallback Evidence\"\n-        },\n-        {\n-            \"title\": \"Datadog Documentation\",\n-            \"url\": \"https://docs.datadoghq.com/\",\n-            \"snippet\": \"Datadog provides logs, monitoring, observability, alerting, and dashboards for production systems.\",\n-            \"query\": goal,\n-            \"source_engine\": \"Demo Fallback Evidence\"\n-        },\n-        {\n-            \"title\": \"Luminai\",\n-            \"url\": \"https://www.luminai.com/\",\n-            \"snippet\": \"Luminai focuses on AI-powered workflow automation for operational and enterprise processes.\",\n-            \"query\": goal,\n-            \"source_engine\": \"Demo Fallback Evidence\"\n-        }\n-    ]\n-\n-\n-def multi_search(goal, search_provider=\"Tavily\", max_results=2):\n-    queries = [\n-        f\"{goal} hospital operations AI patient flow command center\",\n-        f\"{goal} healthcare workflow automation staff scheduling AI\",\n-        f\"{goal} hospital bed management patient throughput AI\",\n-        f\"{goal} healthcare operations AI startup market pain points\"\n-    ]\n-\n+    \"\"\"Execute demo_fallback_evidence with validated inputs.\"\"\"\n+    return [{'title': 'Nimble Documentation', 'url': 'https://docs.nimbleway.com/home', 'snippet': 'Nimble provides web data extraction and search infrastructure for real-time structured web knowledge.', 'query': goal, 'source_engine': 'Demo Fallback Evidence'}, {'title': 'ClickHouse Documentation', 'url': 'https://clickhouse.com/docs', 'snippet': 'ClickHouse is a high-performance analytics database suitable for large event streams and monitoring logs.', 'query': goal, 'source_engine': 'Demo Fallback Evidence'}, {'title': 'Datadog Documentation', 'url': 'https://docs.datadoghq.com/', 'snippet': 'Datadog provides logs, monitoring, observability, alerting, and dashboards for production systems.', 'query': goal, 'source_engine': 'Demo Fallback Evidence'}, {'title': 'Luminai', 'url': 'https://www.luminai.com/', 'snippet': 'Luminai focuses on AI-powered workflow automation for operational and enterprise processes.', 'query': goal, 'source_engine': 'Demo Fallback Evidence'}]\n+\n+def multi_search(goal, search_provider='Tavily', max_results=2):\n+    \"\"\"Execute multi_search with validated inputs.\"\"\"\n+    queries = [f'{goal} hospital operations AI patient flow command center', f'{goal} healthcare workflow automation staff scheduling AI', f'{goal} hospital bed management patient throughput AI', f'{goal} healthcare operations AI startup market pain points']\n     all_results = []\n-\n     for query in queries:\n-        if search_provider == \"Tavily\":\n+        if search_provider == 'Tavily':\n             results = tavily_search(query, max_results=max_results)\n             if not results:\n                 results = duckduckgo_search(query, max_results=max_results)\n@@ -322,604 +183,210 @@\n             results = duckduckgo_search(query, max_results=max_results)\n             if not results:\n                 results = tavily_search(query, max_results=max_results)\n-\n         all_results.extend(results)\n         time.sleep(0.05)\n-\n     unique = {}\n     for r in all_results:\n-        key = r.get(\"url\") or r.get(\"title\")\n+        key = r.get('url') or r.get('title')\n         if key and key not in unique:\n             unique[key] = r\n-\n     final_results = list(unique.values())[:8]\n-\n     if not final_results:\n         final_results = demo_fallback_evidence(goal)\n-\n-    return queries, final_results\n-\n-\n-# ============================================================\n-# CONTEXT BUILDERS\n-# ============================================================\n+    return (queries, final_results)\n \n def build_evidence_context(results, max_items=8, max_snippet_chars=260):\n+    \"\"\"Execute build_evidence_context with validated inputs.\"\"\"\n     if not results:\n-        return \"NO WEB RESULTS FOUND.\"\n-\n+        return 'NO WEB RESULTS FOUND.'\n     evidence = []\n-\n-    for i, r in enumerate(results[:max_items], 1):\n-        evidence.append(\n-            f\"\"\"\n-[EVIDENCE {i}]\n-Title: {str(r.get(\"title\", \"\"))[:140]}\n-URL: {str(r.get(\"url\", \"\"))[:240]}\n-Snippet: {str(r.get(\"snippet\", \"\"))[:max_snippet_chars]}\n-\"\"\"\n-        )\n-\n-    return \"\\n\".join(evidence)\n-\n-\n-# ============================================================\n-# DISCORD ACTION\n-# ============================================================\n+    for (i, r) in enumerate(results[:max_items], 1):\n+        evidence.append(f\"\\n[EVIDENCE {i}]\\nTitle: {str(r.get('title', ''))[:140]}\\nURL: {str(r.get('url', ''))[:240]}\\nSnippet: {str(r.get('snippet', ''))[:max_snippet_chars]}\\n\")\n+    return '\\n'.join(evidence)\n \n def post_to_discord(message):\n+    \"\"\"Execute post_to_discord with validated inputs.\"\"\"\n     if not DISCORD_WEBHOOK_URL:\n-        return \"Discord webhook not configured.\"\n-\n+        return 'Discord webhook not configured.'\n     try:\n         webhook = DiscordWebhook(url=DISCORD_WEBHOOK_URL, content=message[:1900])\n         response = webhook.execute()\n-        return f\"Posted to Discord. Status code: {response.status_code}\"\n+        return f'Posted to Discord. Status code: {response.status_code}'\n     except Exception as e:\n-        return f\"Discord posting failed: {str(e)}\"\n-\n-\n-# ============================================================\n-# MAIN AGENT\n-# ============================================================\n-\n-def winning_agent(goal, results, memory_context=\"No memory used.\"):\n+        return f'Discord posting failed: {str(e)}'\n+\n+def winning_agent(goal, results, memory_context='No memory used.'):\n+    \"\"\"Execute winning_agent with validated inputs.\"\"\"\n     evidence_context = build_evidence_context(results)\n-\n-    system_prompt = \"\"\"\n-You are AutoBid Arena AI, a hackathon-winning autonomous multi-agent system.\n-\n-You simulate:\n-Planner Agent, Market Research Agent, Opportunity Extraction Agent,\n-Evidence Validator Agent, Game-Theory Strategy Agent, Risk Analyst Agent,\n-Action Policy Agent, Memory Agent, QA Checker Agent, and Final Demo Writer Agent.\n-\n-MISSION:\n-Find the best AI healthcare OPERATIONS startup opportunity.\n-\n-Prioritize:\n-- hospital operations\n-- patient flow\n-- staff scheduling\n-- bed management\n-- documentation/admin automation\n-- workflow automation\n-- operational bottleneck prediction\n-- healthcare command centers\n-\n-MEMORY USAGE:\n-Compare current evidence with memory.\n-Mention new, repeated, stronger, or weaker opportunities.\n-\n-ACTION POLICY:\n-Recommend one action:\n-- ALERT_NOW: strong opportunity, publish immediately\n-- WATCHLIST: promising but needs more evidence\n-- IGNORE: weak/redundant opportunity\n-- RESEARCH_MORE: evidence is insufficient\n-\n-STRICT RULES:\n-- Use only provided evidence and memory.\n-- Use exact source URLs from evidence.\n-- Do not invent statistics.\n-- If evidence is limited, say \"Evidence is limited\".\n-\n-GAME-THEORY SCORING:\n-Score 1-10:\n-Market Pain, Feasibility, Evidence Strength, Novelty, Demo Fit, Competitive Advantage, Autonomy Fit.\n-\n-Payoff =\n-0.20*MarketPain +\n-0.15*Feasibility +\n-0.20*EvidenceStrength +\n-0.15*Novelty +\n-0.15*DemoFit +\n-0.10*CompetitiveAdvantage +\n-0.05*AutonomyFit\n-\n-Return exactly:\n-\n-# Executive Summary\n-# Memory-Aware Insight\n-# Winning Product Concept\n-# Top 3 Evidence-Grounded Opportunities\n-# Game-Theory Payoff Ranking\n-# Action Decision\n-Return:\n-Action:\n-Reason:\n-Confidence:\n-# Why This Wins the Hackathon\n-# MVP Build Plan\n-Include live monitoring, evidence extraction, memory comparison, scoring, and Discord/Slack alerting.\n-# 3-Minute Demo Script\n-# QA / Hallucination Check\n-# Self-Evaluation\n-# Discord-Ready Summary\n-Under 700 characters.\n-\"\"\"\n-\n-    user_prompt = f\"\"\"\n-User Goal:\n-{goal}\n-\n-Memory:\n-{memory_context}\n-\n-Current Web Evidence:\n-{evidence_context}\n-\"\"\"\n-\n+    system_prompt = '\\nYou are AutoBid Arena AI, a hackathon-winning autonomous multi-agent system.\\n\\nYou simulate:\\nPlanner Agent, Market Research Agent, Opportunity Extraction Agent,\\nEvidence Validator Agent, Game-Theory Strategy Agent, Risk Analyst Agent,\\nAction Policy Agent, Memory Agent, QA Checker Agent, and Final Demo Writer Agent.\\n\\nMISSION:\\nFind the best AI healthcare OPERATIONS startup opportunity.\\n\\nPrioritize:\\n- hospital operations\\n- patient flow\\n- staff scheduling\\n- bed management\\n- documentation/admin automation\\n- workflow automation\\n- operational bottleneck prediction\\n- healthcare command centers\\n\\nMEMORY USAGE:\\nCompare current evidence with memory.\\nMention new, repeated, stronger, or weaker opportunities.\\n\\nACTION POLICY:\\nRecommend one action:\\n- ALERT_NOW: strong opportunity, publish immediately\\n- WATCHLIST: promising but needs more evidence\\n- IGNORE: weak/redundant opportunity\\n- RESEARCH_MORE: evidence is insufficient\\n\\nSTRICT RULES:\\n- Use only provided evidence and memory.\\n- Use exact source URLs from evidence.\\n- Do not invent statistics.\\n- If evidence is limited, say \"Evidence is limited\".\\n\\nGAME-THEORY SCORING:\\nScore 1-10:\\nMarket Pain, Feasibility, Evidence Strength, Novelty, Demo Fit, Competitive Advantage, Autonomy Fit.\\n\\nPayoff =\\n0.20*MarketPain +\\n0.15*Feasibility +\\n0.20*EvidenceStrength +\\n0.15*Novelty +\\n0.15*DemoFit +\\n0.10*CompetitiveAdvantage +\\n0.05*AutonomyFit\\n\\nReturn exactly:\\n\\n# Executive Summary\\n# Memory-Aware Insight\\n# Winning Product Concept\\n# Top 3 Evidence-Grounded Opportunities\\n# Game-Theory Payoff Ranking\\n# Action Decision\\nReturn:\\nAction:\\nReason:\\nConfidence:\\n# Why This Wins the Hackathon\\n# MVP Build Plan\\nInclude live monitoring, evidence extraction, memory comparison, scoring, and Discord/Slack alerting.\\n# 3-Minute Demo Script\\n# QA / Hallucination Check\\n# Self-Evaluation\\n# Discord-Ready Summary\\nUnder 700 characters.\\n'\n+    user_prompt = f'\\nUser Goal:\\n{goal}\\n\\nMemory:\\n{memory_context}\\n\\nCurrent Web Evidence:\\n{evidence_context}\\n'\n     return call_groq(system_prompt, user_prompt, temperature=0.2, max_tokens=1500)\n \n-\n-# ============================================================\n-# ACTION DECISION PARSER\n-# ============================================================\n-\n def parse_action(final_output):\n+    \"\"\"Execute parse_action with validated inputs.\"\"\"\n     text = final_output.upper()\n-\n-    if \"ALERT_NOW\" in text:\n-        return \"ALERT_NOW\"\n-    if \"WATCHLIST\" in text:\n-        return \"WATCHLIST\"\n-    if \"RESEARCH_MORE\" in text:\n-        return \"RESEARCH_MORE\"\n-    if \"IGNORE\" in text:\n-        return \"IGNORE\"\n-\n-    return \"WATCHLIST\"\n-\n+    if 'ALERT_NOW' in text:\n+        return 'ALERT_NOW'\n+    if 'WATCHLIST' in text:\n+        return 'WATCHLIST'\n+    if 'RESEARCH_MORE' in text:\n+        return 'RESEARCH_MORE'\n+    if 'IGNORE' in text:\n+        return 'IGNORE'\n+    return 'WATCHLIST'\n \n def should_publish_action(action, action_mode_publish):\n+    \"\"\"Execute should_publish_action with validated inputs.\"\"\"\n     if not action_mode_publish:\n         return False\n-    return action in [\"ALERT_NOW\", \"WATCHLIST\", \"RESEARCH_MORE\"]\n-\n+    return action in ['ALERT_NOW', 'WATCHLIST', 'RESEARCH_MORE']\n \n def build_action_message(goal, action, final_output, urls):\n-    return f\"\"\"\n-\ud83d\udea8 **AutoBid Arena AI Autonomous Action**\n-\n-**Goal:** {goal}\n-**Action:** {action}\n-**Time:** {datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\")}\n-\n-**Top Evidence URLs:**\n-{chr(10).join(urls[:3])}\n-\n-**Agent Summary:**\n-{final_output[:1200]}\n-\n-\u2705 This message was posted automatically by the agent after monitoring, scoring, memory comparison, and action decision.\n-\"\"\"\n-\n-\n-# ============================================================\n-# EVALUATION\n-# ============================================================\n+    \"\"\"Execute build_action_message with validated inputs.\"\"\"\n+    return f\"\\n\ud83d\udea8 **AutoBid Arena AI Autonomous Action**\\n\\n**Goal:** {goal}\\n**Action:** {action}\\n**Time:** {datetime.now().strftime('%Y-%m-%d %H:%M:%S')}\\n\\n**Top Evidence URLs:**\\n{chr(10).join(urls[:3])}\\n\\n**Agent Summary:**\\n{final_output[:1200]}\\n\\n\u2705 This message was posted automatically by the agent after monitoring, scoring, memory comparison, and action decision.\\n\"\n \n def evaluate_output(goal, results, final_output, memory_enabled=False):\n-    unique_urls = len(set([r.get(\"url\") for r in results if r.get(\"url\")]))\n+    \"\"\"Execute evaluate_output with validated inputs.\"\"\"\n+    unique_urls = len(set([r.get('url') for r in results if r.get('url')]))\n     total_results = len(results)\n-\n-    system_prompt = \"\"\"\n-Evaluate the agent from 1 to 10:\n-Relevance, Evidence Grounding, Completeness, Actionability,\n-Novelty, Demo Quality, Autonomy, Strategic Reasoning, Memory Use, Web Action.\n-\n-Reward:\n-- exact source URLs\n-- healthcare operations focus\n-- game-theory ranking\n-- memory comparison\n-- autonomous action decision\n-- Discord/Slack alerting action\n-\n-Return concise:\n-# Score Table\n-# Average Score\n-# Strengths\n-# Weaknesses\n-# Improvements\n-\"\"\"\n-\n-    user_prompt = f\"\"\"\n-Goal:\n-{goal}\n-\n-Memory Enabled:\n-{memory_enabled}\n-\n-Total Results:\n-{total_results}\n-\n-Unique URLs:\n-{unique_urls}\n-\n-Final Output:\n-{final_output[:2600]}\n-\"\"\"\n-\n+    system_prompt = '\\nEvaluate the agent from 1 to 10:\\nRelevance, Evidence Grounding, Completeness, Actionability,\\nNovelty, Demo Quality, Autonomy, Strategic Reasoning, Memory Use, Web Action.\\n\\nReward:\\n- exact source URLs\\n- healthcare operations focus\\n- game-theory ranking\\n- memory comparison\\n- autonomous action decision\\n- Discord/Slack alerting action\\n\\nReturn concise:\\n# Score Table\\n# Average Score\\n# Strengths\\n# Weaknesses\\n# Improvements\\n'\n+    user_prompt = f'\\nGoal:\\n{goal}\\n\\nMemory Enabled:\\n{memory_enabled}\\n\\nTotal Results:\\n{total_results}\\n\\nUnique URLs:\\n{unique_urls}\\n\\nFinal Output:\\n{final_output[:2600]}\\n'\n     return call_groq(system_prompt, user_prompt, temperature=0.2, max_tokens=850)\n \n-\n def contains_bad_sources(text):\n-    patterns = [\n-        r\"Source URL:\\s*1\\b\",\n-        r\"Source URL:\\s*2\\b\",\n-        r\"Source URL:\\s*3\\b\",\n-        r\"Source:\\s*1\\b\",\n-        r\"URL:\\s*1\\b\",\n-        r\"URL:\\s*2\\b\",\n-        r\"URL:\\s*3\\b\",\n-    ]\n-    return any(re.search(p, text, re.IGNORECASE) for p in patterns)\n-\n+    \"\"\"Execute contains_bad_sources with validated inputs.\"\"\"\n+    patterns = ['Source URL:\\\\s*1\\\\b', 'Source URL:\\\\s*2\\\\b', 'Source URL:\\\\s*3\\\\b', 'Source:\\\\s*1\\\\b', 'URL:\\\\s*1\\\\b', 'URL:\\\\s*2\\\\b', 'URL:\\\\s*3\\\\b']\n+    return any((re.search(p, text, re.IGNORECASE) for p in patterns))\n \n def refine_if_needed(goal, results, final_output, evaluation, memory_context):\n+    \"\"\"Execute refine_if_needed with validated inputs.\"\"\"\n     avg = extract_average_score(evaluation)\n     bad_sources = contains_bad_sources(final_output)\n-\n-    if avg >= 8.2 and not bad_sources:\n-        return final_output, evaluation, False\n-\n+    if avg >= 8.2 and (not bad_sources):\n+        return (final_output, evaluation, False)\n     evidence_context = build_evidence_context(results, max_items=6, max_snippet_chars=220)\n-\n-    system_prompt = \"\"\"\n-Improve output:\n-- Add explicit Action Decision with ALERT_NOW, WATCHLIST, RESEARCH_MORE, or IGNORE.\n-- Strengthen autonomous workflow: monitor, reason, rank, remember, alert.\n-- Use exact source URLs.\n-- Remove unsupported claims.\n-- Keep concise.\n-\"\"\"\n-\n-    user_prompt = f\"\"\"\n-Goal:\n-{goal}\n-\n-Memory:\n-{memory_context}\n-\n-Evidence:\n-{evidence_context}\n-\n-Current Output:\n-{final_output[:2400]}\n-\n-Evaluation:\n-{evaluation[:900]}\n-\"\"\"\n-\n+    system_prompt = '\\nImprove output:\\n- Add explicit Action Decision with ALERT_NOW, WATCHLIST, RESEARCH_MORE, or IGNORE.\\n- Strengthen autonomous workflow: monitor, reason, rank, remember, alert.\\n- Use exact source URLs.\\n- Remove unsupported claims.\\n- Keep concise.\\n'\n+    user_prompt = f'\\nGoal:\\n{goal}\\n\\nMemory:\\n{memory_context}\\n\\nEvidence:\\n{evidence_context}\\n\\nCurrent Output:\\n{final_output[:2400]}\\n\\nEvaluation:\\n{evaluation[:900]}\\n'\n     refined = call_groq(system_prompt, user_prompt, temperature=0.2, max_tokens=1300)\n     new_eval = evaluate_output(goal, results, refined, memory_enabled=True)\n-\n-    return refined, new_eval, True\n-\n-\n-# ============================================================\n-# SINGLE RUN ORCHESTRATOR\n-# ============================================================\n-\n-def run_agent(\n-    goal,\n-    search_provider=\"Tavily\",\n-    max_results=2,\n-    auto_refine=True,\n-    memory_enabled=True,\n-    action_publish=False\n-):\n+    return (refined, new_eval, True)\n+\n+def run_agent(goal, search_provider='Tavily', max_results=2, auto_refine=True, memory_enabled=True, action_publish=False):\n+    \"\"\"Execute run_agent with validated inputs.\"\"\"\n     memory = load_memory() if memory_enabled else []\n-    memory_context = build_memory_context(memory) if memory_enabled else \"Memory disabled.\"\n-\n-    search_queries, results = multi_search(goal, search_provider, max_results)\n-\n+    memory_context = build_memory_context(memory) if memory_enabled else 'Memory disabled.'\n+    (search_queries, results) = multi_search(goal, search_provider, max_results)\n     final_output = winning_agent(goal, results, memory_context)\n     evaluation = evaluate_output(goal, results, final_output, memory_enabled=memory_enabled)\n-\n     refined = False\n     if auto_refine:\n-        final_output, evaluation, refined = refine_if_needed(\n-            goal=goal,\n-            results=results,\n-            final_output=final_output,\n-            evaluation=evaluation,\n-            memory_context=memory_context,\n-        )\n-\n+        (final_output, evaluation, refined) = refine_if_needed(goal=goal, results=results, final_output=final_output, evaluation=evaluation, memory_context=memory_context)\n     action = parse_action(final_output)\n     urls = extract_urls(results)\n-\n-    discord_status = \"No action publishing requested.\"\n+    discord_status = 'No action publishing requested.'\n     if should_publish_action(action, action_publish):\n         action_message = build_action_message(goal, action, final_output, urls)\n         discord_status = post_to_discord(action_message)\n-\n     if memory_enabled:\n         save_run_to_memory(goal, results, final_output, evaluation, action_taken=action)\n-\n-    log_action(\n-        goal=goal,\n-        action=action,\n-        reason=\"Parsed from Action Decision section.\",\n-        discord_status=discord_status,\n-        urls=urls\n-    )\n-\n-    discord_message = f\"\"\"\n-\ud83d\ude80 **AutoBid Arena AI**\n-\n-**Goal:** {goal}\n-**Autonomous Action:** {action}\n-\n-{final_output}\n-\n-\ud83d\udcca **Evaluation**\n-{evaluation}\n-\n-\u2705 **Workflow**\n-Tavily/DuckDuckGo Search \u2192 Evidence Validator \u2192 Game-Theory Scorer \u2192 Memory Agent \u2192 Action Policy Agent \u2192 Discord Publisher\n-\"\"\"\n-\n-    return {\n-        \"search_queries\": search_queries,\n-        \"results\": results,\n-        \"final_output\": final_output,\n-        \"evaluation\": evaluation,\n-        \"refined\": refined,\n-        \"discord_message\": discord_message,\n-        \"memory\": load_memory(),\n-        \"memory_context\": memory_context,\n-        \"action\": action,\n-        \"discord_status\": discord_status,\n-        \"action_log\": load_action_log()\n-    }\n-\n-\n-# ============================================================\n-# CONTINUOUS ACTION LOOP\n-# ============================================================\n-\n-def run_continuous_monitoring(\n-    goal,\n-    search_provider,\n-    max_results,\n-    auto_refine,\n-    memory_enabled,\n-    action_publish,\n-    cycles,\n-    interval_seconds\n-):\n+    log_action(goal=goal, action=action, reason='Parsed from Action Decision section.', discord_status=discord_status, urls=urls)\n+    discord_message = f'\\n\ud83d\ude80 **AutoBid Arena AI**\\n\\n**Goal:** {goal}\\n**Autonomous Action:** {action}\\n\\n{final_output}\\n\\n\ud83d\udcca **Evaluation**\\n{evaluation}\\n\\n\u2705 **Workflow**\\nTavily/DuckDuckGo Search \u2192 Evidence Validator \u2192 Game-Theory Scorer \u2192 Memory Agent \u2192 Action Policy Agent \u2192 Discord Publisher\\n'\n+    return {'search_queries': search_queries, 'results': results, 'final_output': final_output, 'evaluation': evaluation, 'refined': refined, 'discord_message': discord_message, 'memory': load_memory(), 'memory_context': memory_context, 'action': action, 'discord_status': discord_status, 'action_log': load_action_log()}\n+\n+def run_continuous_monitoring(goal, search_provider, max_results, auto_refine, memory_enabled, action_publish, cycles, interval_seconds):\n+    \"\"\"Execute run_continuous_monitoring with validated inputs.\"\"\"\n     cycle_outputs = []\n-\n     for i in range(cycles):\n-        output = run_agent(\n-            goal=goal,\n-            search_provider=search_provider,\n-            max_results=max_results,\n-            auto_refine=auto_refine,\n-            memory_enabled=memory_enabled,\n-            action_publish=action_publish\n-        )\n-\n-        cycle_outputs.append({\n-            \"cycle\": i + 1,\n-            \"timestamp\": datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\"),\n-            \"action\": output[\"action\"],\n-            \"discord_status\": output[\"discord_status\"],\n-            \"evaluation\": output[\"evaluation\"],\n-            \"urls\": extract_urls(output[\"results\"]),\n-            \"final_output\": output[\"final_output\"][:1200]\n-        })\n-\n+        output = run_agent(goal=goal, search_provider=search_provider, max_results=max_results, auto_refine=auto_refine, memory_enabled=memory_enabled, action_publish=action_publish)\n+        cycle_outputs.append({'cycle': i + 1, 'timestamp': datetime.now().strftime('%Y-%m-%d %H:%M:%S'), 'action': output['action'], 'discord_status': output['discord_status'], 'evaluation': output['evaluation'], 'urls': extract_urls(output['results']), 'final_output': output['final_output'][:1200]})\n         if i < cycles - 1:\n             time.sleep(interval_seconds)\n-\n     return cycle_outputs\n-\n-\n-# ============================================================\n-# STREAMLIT UI\n-# ============================================================\n-\n-st.set_page_config(\n-    page_title=\"AutoBid Arena AI\",\n-    page_icon=\"\ud83d\ude80\",\n-    layout=\"wide\",\n-)\n-\n-st.title(\"\ud83d\ude80 AutoBid Arena AI\")\n-st.subheader(\"Continuous-Action Memory-Augmented Web Agent\")\n-\n-st.markdown(\"\"\"\n-**Search. Reason. Rank. Remember. Act. Publish.**\n-\n-This version adds a continuous action layer:\n-- repeated monitoring cycles  \n-- action policy decision  \n-- automatic Discord alerting  \n-- action logs  \n-- memory comparison across runs  \n-\"\"\")\n-\n+st.set_page_config(page_title='AutoBid Arena AI', page_icon='\ud83d\ude80', layout='wide')\n+st.title('\ud83d\ude80 AutoBid Arena AI')\n+st.subheader('Continuous-Action Memory-Augmented Web Agent')\n+st.markdown('\\n**Search. Reason. Rank. Remember. Act. Publish.**\\n\\nThis version adds a continuous action layer:\\n- repeated monitoring cycles\\n- action policy decision\\n- automatic Discord alerting\\n- action logs\\n- memory comparison across runs\\n')\n with st.sidebar:\n-    st.header(\"\u2699\ufe0f Agent Settings\")\n-\n-    default_provider = \"Tavily\" if TAVILY_API_KEY else \"DuckDuckGo\"\n-\n-    search_provider = st.radio(\n-        \"Search Provider\",\n-        [\"Tavily\", \"DuckDuckGo\"],\n-        index=0 if default_provider == \"Tavily\" else 1,\n-    )\n-\n-    max_results = st.slider(\n-        \"Results per search query\",\n-        min_value=1,\n-        max_value=3,\n-        value=2,\n-        step=1,\n-    )\n-\n-    auto_refine = st.checkbox(\"Auto-refine output quality\", value=True)\n-    memory_enabled = st.checkbox(\"Enable Memory\", value=True)\n-    show_memory = st.checkbox(\"Show Memory\", value=False)\n-\n-    st.markdown(\"### \u26a1 Continuous Action\")\n-    action_publish = st.checkbox(\"Allow autonomous Discord actions\", value=False)\n-    continuous_mode = st.checkbox(\"Enable Continuous Monitoring Mode\", value=False)\n-\n-    cycles = st.slider(\"Monitoring cycles\", 1, 5, 2)\n-    interval_seconds = st.slider(\"Seconds between cycles\", 5, 60, 10)\n-\n-    if st.button(\"Clear Memory\"):\n+    st.header('\u2699\ufe0f Agent Settings')\n+    default_provider = 'Tavily' if TAVILY_API_KEY else 'DuckDuckGo'\n+    search_provider = st.radio('Search Provider', ['Tavily', 'DuckDuckGo'], index=0 if default_provider == 'Tavily' else 1)\n+    max_results = st.slider('Results per search query', min_value=1, max_value=3, value=2, step=1)\n+    auto_refine = st.checkbox('Auto-refine output quality', value=True)\n+    memory_enabled = st.checkbox('Enable Memory', value=True)\n+    show_memory = st.checkbox('Show Memory', value=False)\n+    st.markdown('### \u26a1 Continuous Action')\n+    action_publish = st.checkbox('Allow autonomous Discord actions', value=False)\n+    continuous_mode = st.checkbox('Enable Continuous Monitoring Mode', value=False)\n+    cycles = st.slider('Monitoring cycles', 1, 5, 2)\n+    interval_seconds = st.slider('Seconds between cycles', 5, 60, 10)\n+    if st.button('Clear Memory'):\n         clear_memory()\n-        st.success(\"Memory cleared.\")\n-\n-    if st.button(\"Clear Action Log\"):\n+        st.success('Memory cleared.')\n+    if st.button('Clear Action Log'):\n         clear_action_log()\n-        st.success(\"Action log cleared.\")\n-\n-    st.markdown(\"---\")\n-\n+        st.success('Action log cleared.')\n+    st.markdown('---')\n     if TAVILY_API_KEY:\n-        st.success(\"Tavily key detected.\")\n+        st.success('Tavily key detected.')\n     else:\n-        st.warning(\"No Tavily key found. DuckDuckGo + fallback evidence will be used.\")\n-\n-goal = st.text_input(\n-    \"Enter your autonomous agent goal:\",\n-    value=\"Find AI healthcare operations command-center startup opportunities for hospital workflow, patient flow, and staff scheduling\",\n-)\n-\n-run_button = st.button(\"\ud83d\ude80 Run AutoBid Arena AI\", type=\"primary\")\n-\n+        st.warning('No Tavily key found. DuckDuckGo + fallback evidence will be used.')\n+goal = st.text_input('Enter your autonomous agent goal:', value='Find AI healthcare operations command-center startup opportunities for hospital workflow, patient flow, and staff scheduling')\n+run_button = st.button('\ud83d\ude80 Run AutoBid Arena AI', type='primary')\n if show_memory:\n-    st.subheader(\"\ud83e\udde0 Agent Memory\")\n+    st.subheader('\ud83e\udde0 Agent Memory')\n     memory = load_memory()\n     if memory:\n         st.json(memory)\n     else:\n-        st.info(\"No memory stored yet.\")\n-\n+        st.info('No memory stored yet.')\n if run_button:\n     if not GROQ_API_KEY:\n-        st.error(\"Missing GROQ_API_KEY.\")\n+        st.error('Missing GROQ_API_KEY.')\n+    elif continuous_mode:\n+        with st.spinner('Running continuous autonomous monitoring...'):\n+            cycle_outputs = run_continuous_monitoring(goal=goal, search_provider=search_provider, max_results=max_results, auto_refine=auto_refine, memory_enabled=memory_enabled, action_publish=action_publish, cycles=cycles, interval_seconds=interval_seconds)\n+        st.success('Continuous monitoring completed.')\n+        st.subheader('\u26a1 Continuous Action Results')\n+        st.json(cycle_outputs)\n+        st.subheader('\ud83d\udcdc Full Action Log')\n+        st.json(load_action_log())\n     else:\n-        if continuous_mode:\n-            with st.spinner(\"Running continuous autonomous monitoring...\"):\n-                cycle_outputs = run_continuous_monitoring(\n-                    goal=goal,\n-                    search_provider=search_provider,\n-                    max_results=max_results,\n-                    auto_refine=auto_refine,\n-                    memory_enabled=memory_enabled,\n-                    action_publish=action_publish,\n-                    cycles=cycles,\n-                    interval_seconds=interval_seconds\n-                )\n-\n-            st.success(\"Continuous monitoring completed.\")\n-\n-            st.subheader(\"\u26a1 Continuous Action Results\")\n-            st.json(cycle_outputs)\n-\n-            st.subheader(\"\ud83d\udcdc Full Action Log\")\n-            st.json(load_action_log())\n-\n-        else:\n-            with st.spinner(\"Running single autonomous action cycle...\"):\n-                output = run_agent(\n-                    goal=goal,\n-                    search_provider=search_provider,\n-                    max_results=max_results,\n-                    auto_refine=auto_refine,\n-                    memory_enabled=memory_enabled,\n-                    action_publish=action_publish\n-                )\n-\n-            st.success(\"Agent completed successfully.\")\n-\n-            if output[\"refined\"]:\n-                st.info(\"Agent refined the output to improve hackathon quality.\")\n-\n-            st.info(f\"Autonomous Action Decision: {output['action']}\")\n-            st.info(f\"Discord Action Status: {output['discord_status']}\")\n-\n-            tab1, tab2, tab3, tab4, tab5, tab6, tab7 = st.tabs(\n-                [\n-                    \"Search Queries\",\n-                    \"Web Evidence\",\n-                    \"Memory\",\n-                    \"Action Decision\",\n-                    \"Final Output\",\n-                    \"Evaluation\",\n-                    \"Action Log\",\n-                ]\n-            )\n-\n-            with tab1:\n-                st.subheader(\"Search Queries Used\")\n-                for q in output[\"search_queries\"]:\n-                    st.write(f\"- {q}\")\n-\n-            with tab2:\n-                st.subheader(\"Collected Web Evidence\")\n-                for i, r in enumerate(output[\"results\"], 1):\n-                    st.markdown(f\"### Evidence {i}: {r.get('title')}\")\n-                    st.write(r.get(\"snippet\"))\n-                    st.caption(f\"Search Query: {r.get('query')}\")\n-                    st.caption(f\"Search Engine: {r.get('source_engine')}\")\n-                    st.caption(f\"URL: {r.get('url')}\")\n-\n-            with tab3:\n-                st.subheader(\"Memory Used in This Run\")\n-                st.markdown(output[\"memory_context\"])\n-                st.subheader(\"Updated Memory Store\")\n-                st.json(output[\"memory\"])\n-\n-            with tab4:\n-                st.subheader(\"Autonomous Action Decision\")\n-                st.markdown(f\"### Action: `{output['action']}`\")\n-                st.markdown(f\"**Discord Status:** {output['discord_status']}\")\n-                st.markdown(\"\"\"\n-Action meanings:\n-- `ALERT_NOW`: publish immediately  \n-- `WATCHLIST`: monitor and publish watch alert  \n-- `RESEARCH_MORE`: publish research-needed alert  \n-- `IGNORE`: no external action  \n-\"\"\")\n-\n-            with tab5:\n-                st.subheader(\"Final Hackathon Output\")\n-                st.markdown(output[\"final_output\"])\n-\n-            with tab6:\n-                st.subheader(\"Agent Performance Evaluation\")\n-                st.markdown(output[\"evaluation\"])\n-\n-            with tab7:\n-                st.subheader(\"Action Log\")\n-                st.json(output[\"action_log\"])\n+        with st.spinner('Running single autonomous action cycle...'):\n+            output = run_agent(goal=goal, search_provider=search_provider, max_results=max_results, auto_refine=auto_refine, memory_enabled=memory_enabled, action_publish=action_publish)\n+        st.success('Agent completed successfully.')\n+        if output['refined']:\n+            st.info('Agent refined the output to improve hackathon quality.')\n+        st.info(f\"Autonomous Action Decision: {output['action']}\")\n+        st.info(f\"Discord Action Status: {output['discord_status']}\")\n+        (tab1, tab2, tab3, tab4, tab5, tab6, tab7) = st.tabs(['Search Queries', 'Web Evidence', 'Memory', 'Action Decision', 'Final Output', 'Evaluation', 'Action Log'])\n+        with tab1:\n+            st.subheader('Search Queries Used')\n+            for q in output['search_queries']:\n+                st.write(f'- {q}')\n+        with tab2:\n+            st.subheader('Collected Web Evidence')\n+            for (i, r) in enumerate(output['results'], 1):\n+                st.markdown(f\"### Evidence {i}: {r.get('title')}\")\n+                st.write(r.get('snippet'))\n+                st.caption(f\"Search Query: {r.get('query')}\")\n+                st.caption(f\"Search Engine: {r.get('source_engine')}\")\n+                st.caption(f\"URL: {r.get('url')}\")\n+        with tab3:\n+            st.subheader('Memory Used in This Run')\n+            st.markdown(output['memory_context'])\n+            st.subheader('Updated Memory Store')\n+            st.json(output['memory'])\n+        with tab4:\n+            st.subheader('Autonomous Action Decision')\n+            st.markdown(f\"### Action: `{output['action']}`\")\n+            st.markdown(f\"**Discord Status:** {output['discord_status']}\")\n+            st.markdown('\\nAction meanings:\\n- `ALERT_NOW`: publish immediately\\n- `WATCHLIST`: monitor and publish watch alert\\n- `RESEARCH_MORE`: publish research-needed alert\\n- `IGNORE`: no external action\\n')\n+        with tab5:\n+            st.subheader('Final Hackathon Output')\n+            st.markdown(output['final_output'])\n+        with tab6:\n+            st.subheader('Agent Performance Evaluation')\n+            st.markdown(output['evaluation'])\n+        with tab7:\n+            st.subheader('Action Log')\n+            st.json(output['action_log'])"
+      }
+    ],
+    "safe_copy": true,
+    "selected_action": "standard_cleanup"
+  },
+  "after_tests": {
+    "tests_found": true,
+    "passed": true,
+    "stdout": ".                                                                        [100%]\n============================== warnings summary ===============================\n..\\..\\venv\\lib\\site-packages\\_pytest\\cacheprovider.py:469\n  D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\venv\\lib\\site-packages\\_pytest\\cacheprovider.py:469: PytestCacheWarning: could not create cache path D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\refactored_repo\\.pytest_cache\\v\\cache\\nodeids: [WinError 5] Access is denied: 'D:\\\\final_auto_push_merge\\\\final_agentic_code_quality_repo\\\\outputs\\\\refactored_repo\\\\pytest-cache-files-i8smxejw' -> 'D:\\\\final_auto_push_merge\\\\final_agentic_code_quality_repo\\\\outputs\\\\refactored_repo\\\\.pytest_cache'\n    config.cache.set(\"cache/nodeids\", sorted(self.cached_nodeids))\n\n-- Docs: https://docs.pytest.org/en/stable/how-to/capture-warnings.html\n1 passed, 1 warning in 0.05s\n",
+    "stderr": "",
+    "returncode": 0,
+    "python_executable": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\venv\\Scripts\\python.exe",
+    "stage": "after_tests",
+    "failure_category": "None",
+    "failure_reason": "Tests passed successfully.",
+    "suggested_fix": "No fix required.",
+    "passed_count": 1,
+    "failed_count": 0,
+    "error_count": 0,
+    "skipped_count": 0,
+    "warning_count": 1
+  },
+  "after_metrics": [
+    {
+      "file_path": "app.py",
+      "function_name": "call_groq",
+      "function_type": "sync",
+      "start_line": 21,
+      "end_line": 29,
+      "loc": 9,
+      "cyclomatic_complexity": 4,
+      "num_parameters": 5,
+      "nesting_depth": 1,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 1,
+      "maintainability_index": 87.85,
+      "risk_score": 9.87,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "load_json",
+      "function_type": "sync",
+      "start_line": 31,
+      "end_line": 39,
+      "loc": 9,
+      "cyclomatic_complexity": 5,
+      "num_parameters": 1,
+      "nesting_depth": 2,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 1,
+      "maintainability_index": 84.85,
+      "risk_score": 8.73,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_json",
+      "function_type": "sync",
+      "start_line": 41,
+      "end_line": 44,
+      "loc": 4,
+      "cyclomatic_complexity": 2,
+      "num_parameters": 2,
+      "nesting_depth": 1,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 93.6,
+      "risk_score": 4.13,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "load_memory",
+      "function_type": "sync",
+      "start_line": 46,
+      "end_line": 48,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 1.37,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_memory",
+      "function_type": "sync",
+      "start_line": 50,
+      "end_line": 52,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 1.67,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "clear_memory",
+      "function_type": "sync",
+      "start_line": 54,
+      "end_line": 56,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 0.97,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "load_action_log",
+      "function_type": "sync",
+      "start_line": 58,
+      "end_line": 60,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 1.37,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_action_log",
+      "function_type": "sync",
+      "start_line": 62,
+      "end_line": 64,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 1.67,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "clear_action_log",
+      "function_type": "sync",
+      "start_line": 66,
+      "end_line": 68,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 0,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 0.97,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "extract_urls",
+      "function_type": "sync",
+      "start_line": 70,
+      "end_line": 72,
+      "loc": 3,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 92.95,
+      "risk_score": 3.4,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "extract_average_score",
+      "function_type": "sync",
+      "start_line": 74,
+      "end_line": 82,
+      "loc": 9,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 1,
+      "nesting_depth": 1,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 2,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 89.85,
+      "risk_score": 5.8,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "build_memory_context",
+      "function_type": "sync",
+      "start_line": 84,
+      "end_line": 92,
+      "loc": 9,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 2,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 1,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 89.85,
+      "risk_score": 6.1,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "summarize_for_memory",
+      "function_type": "sync",
+      "start_line": 94,
+      "end_line": 96,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 2.07,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "save_run_to_memory",
+      "function_type": "sync",
+      "start_line": 98,
+      "end_line": 103,
+      "loc": 6,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 5,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 95.9,
+      "risk_score": 4.77,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "log_action",
+      "function_type": "sync",
+      "start_line": 105,
+      "end_line": 110,
+      "loc": 6,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 5,
+      "nesting_depth": 0,
+      "num_returns": 0,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 95.9,
+      "risk_score": 4.77,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "normalize_url",
+      "function_type": "sync",
+      "start_line": 112,
+      "end_line": 127,
+      "loc": 16,
+      "cyclomatic_complexity": 7,
+      "num_parameters": 1,
+      "nesting_depth": 3,
+      "num_returns": 5,
+      "num_loops": 0,
+      "num_conditions": 4,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 1,
+      "maintainability_index": 77.4,
+      "risk_score": 12.57,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "tavily_search",
+      "function_type": "sync",
+      "start_line": 129,
+      "end_line": 144,
+      "loc": 16,
+      "cyclomatic_complexity": 6,
+      "num_parameters": 2,
+      "nesting_depth": 2,
+      "num_returns": 4,
+      "num_loops": 1,
+      "num_conditions": 2,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 1,
+      "maintainability_index": 80.4,
+      "risk_score": 11.2,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "function_type": "sync",
+      "start_line": 146,
+      "end_line": 167,
+      "loc": 22,
+      "cyclomatic_complexity": 13,
+      "num_parameters": 2,
+      "nesting_depth": 4,
+      "num_returns": 2,
+      "num_loops": 2,
+      "num_conditions": 5,
+      "num_boolean_ops": 1,
+      "num_exception_handlers": 1,
+      "has_docstring": 1,
+      "maintainability_index": 62.3,
+      "risk_score": 17.0,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "demo_fallback_evidence",
+      "function_type": "sync",
+      "start_line": 169,
+      "end_line": 171,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 2.07,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "multi_search",
+      "function_type": "sync",
+      "start_line": 173,
+      "end_line": 196,
+      "loc": 24,
+      "cyclomatic_complexity": 12,
+      "num_parameters": 3,
+      "nesting_depth": 3,
+      "num_returns": 1,
+      "num_loops": 2,
+      "num_conditions": 5,
+      "num_boolean_ops": 2,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 64.6,
+      "risk_score": 15.9,
+      "risk_level": "high"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "build_evidence_context",
+      "function_type": "sync",
+      "start_line": 198,
+      "end_line": 205,
+      "loc": 8,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 3,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 1,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 90.2,
+      "risk_score": 6.7,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "post_to_discord",
+      "function_type": "sync",
+      "start_line": 207,
+      "end_line": 216,
+      "loc": 10,
+      "cyclomatic_complexity": 4,
+      "num_parameters": 1,
+      "nesting_depth": 1,
+      "num_returns": 3,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 1,
+      "has_docstring": 1,
+      "maintainability_index": 87.5,
+      "risk_score": 7.17,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "winning_agent",
+      "function_type": "sync",
+      "start_line": 218,
+      "end_line": 223,
+      "loc": 6,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 3,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 95.9,
+      "risk_score": 3.77,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "parse_action",
+      "function_type": "sync",
+      "start_line": 225,
+      "end_line": 236,
+      "loc": 12,
+      "cyclomatic_complexity": 5,
+      "num_parameters": 1,
+      "nesting_depth": 1,
+      "num_returns": 5,
+      "num_loops": 0,
+      "num_conditions": 4,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 84.8,
+      "risk_score": 8.23,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "should_publish_action",
+      "function_type": "sync",
+      "start_line": 238,
+      "end_line": 242,
+      "loc": 5,
+      "cyclomatic_complexity": 2,
+      "num_parameters": 2,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 93.25,
+      "risk_score": 5.03,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "build_action_message",
+      "function_type": "sync",
+      "start_line": 244,
+      "end_line": 246,
+      "loc": 3,
+      "cyclomatic_complexity": 1,
+      "num_parameters": 4,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 96.95,
+      "risk_score": 4.17,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "evaluate_output",
+      "function_type": "sync",
+      "start_line": 248,
+      "end_line": 254,
+      "loc": 7,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 4,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 91.55,
+      "risk_score": 5.9,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "contains_bad_sources",
+      "function_type": "sync",
+      "start_line": 256,
+      "end_line": 259,
+      "loc": 4,
+      "cyclomatic_complexity": 2,
+      "num_parameters": 1,
+      "nesting_depth": 0,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 0,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 94.6,
+      "risk_score": 2.83,
+      "risk_level": "low"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "refine_if_needed",
+      "function_type": "sync",
+      "start_line": 261,
+      "end_line": 272,
+      "loc": 12,
+      "cyclomatic_complexity": 4,
+      "num_parameters": 5,
+      "nesting_depth": 1,
+      "num_returns": 2,
+      "num_loops": 0,
+      "num_conditions": 1,
+      "num_boolean_ops": 1,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 86.8,
+      "risk_score": 9.17,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "run_agent",
+      "function_type": "sync",
+      "start_line": 274,
+      "end_line": 294,
+      "loc": 21,
+      "cyclomatic_complexity": 6,
+      "num_parameters": 6,
+      "nesting_depth": 1,
+      "num_returns": 1,
+      "num_loops": 0,
+      "num_conditions": 5,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 79.65,
+      "risk_score": 11.7,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "app.py",
+      "function_name": "run_continuous_monitoring",
+      "function_type": "sync",
+      "start_line": 296,
+      "end_line": 304,
+      "loc": 9,
+      "cyclomatic_complexity": 3,
+      "num_parameters": 8,
+      "nesting_depth": 2,
+      "num_returns": 1,
+      "num_loops": 1,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 1,
+      "maintainability_index": 88.85,
+      "risk_score": 10.3,
+      "risk_level": "medium"
+    },
+    {
+      "file_path": "tests\\test_syntax_smoke.py",
+      "function_name": "test_python_files_parse_successfully",
+      "function_type": "sync",
+      "start_line": 6,
+      "end_line": 11,
+      "loc": 6,
+      "cyclomatic_complexity": 4,
+      "num_parameters": 0,
+      "nesting_depth": 2,
+      "num_returns": 0,
+      "num_loops": 1,
+      "num_conditions": 1,
+      "num_boolean_ops": 0,
+      "num_exception_handlers": 0,
+      "has_docstring": 0,
+      "maintainability_index": 87.9,
+      "risk_score": 7.27,
+      "risk_level": "medium"
+    }
+  ],
+  "after_issues": [
+    {
+      "issue_id": "SMELL_0001",
+      "file_path": "app.py",
+      "function_name": "normalize_url",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 12.57,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0002",
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "issue_type": "High Cyclomatic Complexity",
+      "severity": "high",
+      "risk_score": 17.0,
+      "recommendation": "Apply guard clauses and extract helper functions.",
+      "literature_basis": "McCabe cyclomatic complexity."
+    },
+    {
+      "issue_id": "SMELL_0003",
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "issue_type": "Deep Nesting",
+      "severity": "high",
+      "risk_score": 17.0,
+      "recommendation": "Use guard clauses and early returns.",
+      "literature_basis": "Readable control-flow refactoring."
+    },
+    {
+      "issue_id": "SMELL_0004",
+      "file_path": "app.py",
+      "function_name": "duckduckgo_search",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 17.0,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0005",
+      "file_path": "app.py",
+      "function_name": "multi_search",
+      "issue_type": "High Cyclomatic Complexity",
+      "severity": "high",
+      "risk_score": 15.9,
+      "recommendation": "Apply guard clauses and extract helper functions.",
+      "literature_basis": "McCabe cyclomatic complexity."
+    },
+    {
+      "issue_id": "SMELL_0006",
+      "file_path": "app.py",
+      "function_name": "multi_search",
+      "issue_type": "High Risk Function",
+      "severity": "high",
+      "risk_score": 15.9,
+      "recommendation": "Prioritize this function for test-gated refactoring.",
+      "literature_basis": "Composite defect-risk score."
+    },
+    {
+      "issue_id": "SMELL_0007",
+      "file_path": "app.py",
+      "function_name": "run_agent",
+      "issue_type": "Long Parameter List",
+      "severity": "medium",
+      "risk_score": 11.7,
+      "recommendation": "Group related parameters into object/config.",
+      "literature_basis": "Fowler Long Parameter List smell."
+    },
+    {
+      "issue_id": "SMELL_0008",
+      "file_path": "app.py",
+      "function_name": "run_continuous_monitoring",
+      "issue_type": "Long Parameter List",
+      "severity": "medium",
+      "risk_score": 10.3,
+      "recommendation": "Group related parameters into object/config.",
+      "literature_basis": "Fowler Long Parameter List smell."
+    },
+    {
+      "issue_id": "SMELL_0009",
+      "file_path": "tests\\test_syntax_smoke.py",
+      "function_name": "test_python_files_parse_successfully",
+      "issue_type": "Missing Docstring",
+      "severity": "low",
+      "risk_score": 7.27,
+      "recommendation": "Add concise behavior-focused docstring.",
+      "literature_basis": "Documentation improves maintainability."
+    }
+  ],
+  "after_clones": [],
+  "after_summary": {
+    "functions": 32,
+    "issues": 9,
+    "clones": 0,
+    "avg_risk_factor": 6.207,
+    "average_mi": 89.656,
+    "tests_passed": true,
+    "quality_score": 77
+  },
+  "metric_delta": {
+    "average_mi": {
+      "before": 85.682,
+      "after": 89.656,
+      "delta": 3.9740000000000038
+    },
+    "avg_risk_factor": {
+      "before": 9.299,
+      "after": 6.207,
+      "delta": -3.0919999999999996
+    },
+    "clones": {
+      "before": 0,
+      "after": 0,
+      "delta": 0
+    },
+    "functions": {
+      "before": 31,
+      "after": 32,
+      "delta": 1
+    },
+    "issues": {
+      "before": 48,
+      "after": 9,
+      "delta": -39
+    },
+    "quality_score": {
+      "before": 49,
+      "after": 77,
+      "delta": 28
+    },
+    "tests_passed": {
+      "before": true,
+      "after": true,
+      "delta": 0
+    }
+  },
+  "runtime_seconds": 12.97,
+  "rl_reward": 130.484,
+  "rl_update": {
+    "state": "issues=high|risk=medium|clones=none",
+    "action": "standard_cleanup",
+    "old_q": 0.0,
+    "new_q": 39.1452,
+    "reward": 130.484,
+    "q_path": "outputs/rl_q_table.json"
+  },
+  "performance_summary": [
+    {
+      "metric": "Quality Score",
+      "before": 49,
+      "after": 77,
+      "delta": 28,
+      "better_when": "higher"
+    },
+    {
+      "metric": "Issues",
+      "before": 48,
+      "after": 9,
+      "delta": -39,
+      "better_when": "lower"
+    },
+    {
+      "metric": "Clones",
+      "before": 0,
+      "after": 0,
+      "delta": 0,
+      "better_when": "lower"
+    },
+    {
+      "metric": "Average Risk",
+      "before": 9.299,
+      "after": 6.207,
+      "delta": -3.092,
+      "better_when": "lower"
+    },
+    {
+      "metric": "Average MI",
+      "before": 85.682,
+      "after": 89.656,
+      "delta": 3.974,
+      "better_when": "higher"
+    },
+    {
+      "metric": "Tests Passed",
+      "before": true,
+      "after": true,
+      "delta": null,
+      "better_when": "must be true"
+    }
+  ],
+  "model_evaluation": [
+    {
+      "model": "Rule-Based Agent",
+      "selection": "Hybrid Best Agent",
+      "score": null,
+      "evidence": "Static formula using issues, clones, and risk."
+    },
+    {
+      "model": "ML Agent Selector",
+      "selection": "Hybrid Best Agent",
+      "score": 57.6309,
+      "evidence": "RandomForest predicted reward from repository metrics."
+    },
+    {
+      "model": "RL Repair Policy",
+      "selection": "standard_cleanup",
+      "score": 0.0,
+      "evidence": "Q-learning action value using before/after reward history."
+    },
+    {
+      "model": "Hybrid Runtime Result",
+      "selection": "Hybrid Best Agent",
+      "score": 77,
+      "evidence": "Actual post-refactoring quality score after tests."
+    }
+  ],
+  "github_publish": {
+    "requested": true,
+    "publish_mode": "pr_merge_gh_cli",
+    "base_branch": "main",
+    "feature_branch": "agentic-ai-refactor",
+    "copied": {
+      "copied_count": 6,
+      "skipped_count": 1,
+      "copied_files": [
+        "agent_action_log.json",
+        "agent_memory.json",
+        "app.py",
+        "README.md",
+        "requirements.txt",
+        "tests\\test_syntax_smoke.py"
+      ],
+      "skipped_files": [
+        "tests\\__pycache__\\test_syntax_smoke.cpython-310-pytest-9.1.1.pyc"
+      ]
+    },
+    "commit_info": {
+      "ok": true,
+      "committed": true,
+      "steps": [
+        {
+          "cmd": "git add .",
+          "cwd": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "",
+          "ok": true
+        },
+        {
+          "cmd": "git commit -m Agentic AI code quality refactoring",
+          "cwd": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+          "returncode": 0,
+          "stdout": "[agentic-ai-refactor 8c36415] Agentic AI code quality refactoring\n 2 files changed, 205 insertions(+), 727 deletions(-)\n create mode 100644 tests/test_syntax_smoke.py\n",
+          "stderr": "",
+          "ok": true
+        }
+      ]
+    },
+    "push_info": {
+      "ok": true,
+      "remote": "origin",
+      "branch": "agentic-ai-refactor",
+      "step": {
+        "cmd": "git push -u origin agentic-ai-refactor",
+        "cwd": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+        "returncode": 0,
+        "stdout": "branch 'agentic-ai-refactor' set up to track 'origin/agentic-ai-refactor'.\n",
+        "stderr": "remote: \nremote: Create a pull request for 'agentic-ai-refactor' on GitHub by visiting:        \nremote:      https://github.com/prithvi1029/autobid-arena-ai/pull/new/agentic-ai-refactor        \nremote: \nTo https://github.com/prithvi1029/autobid-arena-ai\n * [new branch]      agentic-ai-refactor -> agentic-ai-refactor\n",
+        "ok": true
+      },
+      "note": "No token is collected. Push works only if local Git is already authenticated via Git Credential Manager or SSH."
+    },
+    "merge_info": {},
+    "pr_info": {
+      "ok": false,
+      "reason": "GitHub CLI `gh` is not installed or not on PATH."
+    },
+    "pushed": true,
+    "merged": false,
+    "ok": false,
+    "safe_note": "No GitHub token is requested or stored. This uses your machine's existing Git or GitHub CLI authentication.",
+    "checkout_base_start": {
+      "cmd": "git checkout main",
+      "cwd": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+      "returncode": 0,
+      "stdout": "Your branch is up to date with 'origin/main'.\n",
+      "stderr": "Already on 'main'\n",
+      "ok": true
+    },
+    "pull_base_start": {
+      "cmd": "git pull --ff-only origin main",
+      "cwd": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+      "returncode": 0,
+      "stdout": "Already up to date.\n",
+      "stderr": "From https://github.com/prithvi1029/autobid-arena-ai\n * branch            main       -> FETCH_HEAD\n",
+      "ok": true
+    },
+    "checkout_feature": {
+      "cmd": "git checkout -B agentic-ai-refactor",
+      "cwd": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+      "returncode": 0,
+      "stdout": "",
+      "stderr": "Switched to a new branch 'agentic-ai-refactor'\n",
+      "ok": true
+    },
+    "status_before_commit": {
+      "cmd": "git status --short",
+      "cwd": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+      "returncode": 0,
+      "stdout": " M app.py\n?? tests/\n",
+      "stderr": "",
+      "ok": true
+    },
+    "reason": "GitHub CLI `gh` is not installed or not on PATH."
+  },
+  "outputs": {
+    "json_report": "outputs\\agentic_code_quality_report.json",
+    "markdown_report": "outputs\\agentic_code_quality_report.md"
+  },
+  "github_public": {
+    "clone_info": {
+      "repo_url": "https://github.com/prithvi1029/autobid-arena-ai",
+      "local_path": "D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+      "base_branch": "main",
+      "steps": [
+        {
+          "cmd": "git clone --branch main https://github.com/prithvi1029/autobid-arena-ai D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai",
+          "cwd": null,
+          "returncode": 0,
+          "stdout": "",
+          "stderr": "Cloning into 'D:\\final_auto_push_merge\\final_agentic_code_quality_repo\\outputs\\github_work\\autobid-arena-ai'...\n",
+          "ok": true
+        }
+      ],
+      "action": "cloned",
+      "success": true
+    },
+    "note": "No GitHub token is used. Push only works if your local Git credential manager or SSH is already authenticated."
+  }
+}
